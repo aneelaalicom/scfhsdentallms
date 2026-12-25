@@ -1,0 +1,602 @@
+[
+  {
+    "id": 301,
+    "question": "In dental radiography, what does increasing the kVp (kilovoltage peak) do to the contrast scale of the image?",
+    "options": { "A": "Creates fewer shades of gray (high contrast)", "B": "Creates more shades of gray (longer/lower contrast scale)", "C": "Makes the image completely black", "D": "Eliminates all shadows" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 302,
+    "question": "On a panoramic radiograph, how does the inferior border of the mandible typically appear?",
+    "options": { "A": "As a radiolucent (dark) band", "B": "As a radiopaque (white) band", "C": "Completely invisible", "D": "As a dotted line" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 303,
+    "question": "What happens to a radiographic image if the patient moves during exposure?",
+    "options": { "A": "Cone-cut", "B": "Blurred image", "C": "Elongation", "D": "Foreshortening" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 304,
+    "question": "What is the primary cause of a very dark dental X-ray film?",
+    "options": { "A": "Under-exposure", "B": "Over-exposure or over-developing", "C": "Inadequate rinsing", "D": "Placing the film backward" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 305,
+    "question": "Which radiographic technique is used when the paralleling technique is impossible due to a shallow palate or tori?",
+    "options": { "A": "Occlusal technique", "B": "Bisecting-angle technique", "C": "Panoramic technique", "D": "Bitewing technique" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 306,
+    "question": "Why must a dental assistant never hold the film or sensor in the patient's mouth during an X-ray exposure?",
+    "options": { "A": "It causes elongation of the image", "B": "It exposes the operator to unnecessary ionizing radiation", "C": "It damages the sensor cord", "D": "It causes a herringbone pattern" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 307,
+    "question": "Which type of light is used in a dental darkroom while handling unexposed or undeveloped film?",
+    "options": { "A": "Bright fluorescent light", "B": "Safelight", "C": "Ultraviolet light", "D": "Halogen spotlight" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 308,
+    "question": "What is the advantage of a digital X-ray sensor over conventional film?",
+    "options": { "A": "Requires chemical developing", "B": "Image is instant and requires a lower radiation dose", "C": "Can be heat-sterilized in an autoclave", "D": "Uses a higher radiation dose" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 309,
+    "question": "In a dental X-ray tubehead, what produces X-rays?",
+    "options": { "A": "Heating the oil bath", "B": "Electrons striking the target", "C": "Light passing through the collimator", "D": "Rotating the exposure timer" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 310,
+    "question": "Which of the following is the correct order of the chain of infection?",
+    "options": { "A": "Reservoir → infectious agent → host → transmission", "B": "Infectious agent → reservoir → exit → transmission → entry → susceptible host", "C": "Entry → exit → reservoir → host → infectious agent", "D": "Susceptible host → transmission → infectious agent → reservoir" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 311,
+    "question": "Under standard precautions, how should all patients' blood and saliva be treated?",
+    "options": { "A": "As infectious only if the patient discloses a disease", "B": "As potentially infectious for every patient", "C": "As non-infectious unless visibly bloody", "D": "As sterile during routine exams" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 312,
+    "question": "Which type of infection remains dormant in the body and may reactivate later?",
+    "options": { "A": "Acute infection", "B": "Latent infection", "C": "Opportunistic infection", "D": "Chronic infection" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 313,
+    "question": "Which type of infection typically occurs in a host with a weakened immune system?",
+    "options": { "A": "Acute infection", "B": "Latent infection", "C": "Opportunistic infection", "D": "Vector-borne infection" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 314,
+    "question": "Which water-based handwashing agent has a long-acting (sustained/residual) germicidal effect?",
+    "options": { "A": "Iodophors", "B": "Chlorhexidine", "C": "Plain tap water", "D": "Alcohol wipes alone" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 315,
+    "question": "During PPE removal (doffing), which item is typically removed first because it is the most contaminated?",
+    "options": { "A": "Eyewear", "B": "Mask", "C": "Gloves", "D": "Gown" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 316,
+    "question": "What are the approximate temperature parameters for a prevacuum (high-speed) steam autoclave cycle?",
+    "options": { "A": "100°C", "B": "121°C", "C": "132–134°C", "D": "160°C" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 317,
+    "question": "What does the term 'bioburden' refer to in infection control?",
+    "options": { "A": "The weight of the sterilization pouch", "B": "The number of microorganisms present on an instrument", "C": "The cost of PPE", "D": "The temperature of the ultrasonic cleaner" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 318,
+    "question": "Which monitoring method involves checking the sterilizer's time, temperature, and pressure gauges during every cycle?",
+    "options": { "A": "Biological monitoring", "B": "Chemical monitoring", "C": "Mechanical monitoring", "D": "Bowie-Dick monitoring" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 319,
+    "question": "Why are bacterial spores used to test dental sterilizers?",
+    "options": { "A": "They are easy to kill with cold water", "B": "They are dormant, have a shell-like coat, and are very resistant to heat and chemicals", "C": "They change the color of stainless steel", "D": "They multiply rapidly on dry metal" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 320,
+    "question": "Which four factors must be present together for dental caries to develop?",
+    "options": { "A": "Susceptible tooth, bacteria (plaque), fermentable sugar, and time", "B": "Calculus, saliva, fluoride, and protein", "C": "Vitamin D, enamel, water, and plaque", "D": "Gingiva, sugar, bone, and bacteria" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 321,
+    "question": "Regarding sugar and dental caries, which factor matters more?",
+    "options": { "A": "Total amount of sugar eaten once a day", "B": "Frequency of sugar intake (snacking/sipping)", "C": "Color of the sugary food", "D": "Temperature of the drink" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 322,
+    "question": "What is the optimal fluoride concentration in drinking water according to the source notes?",
+    "options": { "A": "0.1–0.3 mg/L", "B": "0.7–1.2 mg/L (ppm)", "C": "2.5–4.0 mg/L", "D": "5.0–10.0 mg/L" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 323,
+    "question": "How does fluoride make tooth enamel more resistant to acid attacks?",
+    "options": { "A": "By removing all calcium from enamel", "B": "By being incorporated into enamel to form fluorapatite", "C": "By creating a thick rubber coating on the tooth", "D": "By neutralizing saliva permanently" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 324,
+    "question": "After brushing with fluoride toothpaste, what should a patient be advised to do to keep fluoride working?",
+    "options": { "A": "Rinse heavily with water for 2 minutes", "B": "Spit, and do not rinse heavily", "C": "Brush again with plain water", "D": "Drink acidic juice immediately" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 325,
+    "question": "Which preventive appliance is used to protect the teeth against sports injuries?",
+    "options": { "A": "Night guard", "B": "Mouthguard", "C": "Space maintainer", "D": "Retainer" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 326,
+    "question": "Which appliance is used to protect the teeth against wear caused by bruxism (grinding)?",
+    "options": { "A": "Sports mouthguard", "B": "Night guard", "C": "Bite block", "D": "Rubber dam" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 327,
+    "question": "How is a patient's dental recall interval best determined?",
+    "options": { "A": "Fixed at every 3 months for everyone", "B": "Fixed at every 2 years for everyone", "C": "Based on the patient's individual caries and periodontal risk", "D": "Based only on the patient's age" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 328,
+    "question": "Which oral hygiene instruction applies to using dental floss or interdental brushes?",
+    "options": { "A": "They are only for posterior teeth", "B": "They clean the proximal surfaces that a toothbrush cannot reach", "C": "They replace toothbrushing completely", "D": "They should only be used once a week" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 329,
+    "question": "In emergency care, what is the recommended compression depth for adult CPR?",
+    "options": { "A": "About 0.5 inch (1 cm)", "B": "About 2 inches (5 cm)", "C": "About 4 inches (10 cm)", "D": "About 6 inches (15 cm)" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 330,
+    "question": "What is the first-line action for a patient experiencing an acute asthma attack with wheezing and breathlessness?",
+    "options": { "A": "Place the patient completely flat on their back", "B": "Stop treatment, sit the patient upright, and give their albuterol/salbutamol inhaler", "C": "Give sublingual nitroglycerin", "D": "Administer oral glucose gel" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 331,
+    "question": "Which emergency medication is used to relieve swelling, itching, and rash in milder allergic reactions?",
+    "options": { "A": "Epinephrine IM", "B": "Antihistamine", "C": "Nitroglycerin", "D": "Insulin" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 332,
+    "question": "What does the stroke recognition acronym 'FAST' stand for?",
+    "options": { "A": "Fever, Airway, Shock, Temperature", "B": "Face, Arms, Speech, Time", "C": "Fainting, Angina, Seizure, Trauma", "D": "Fluids, Aspirin, Suction, Tourniquet" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 333,
+    "question": "If a patient is pregnant and late in their third trimester, why should they NOT be laid completely flat on their back?",
+    "options": { "A": "Risk of tooth decay", "B": "Risk of supine hypotensive syndrome (turn her on her left side)", "C": "Risk of immediate tooth eruption", "D": "Risk of hypoglycemia" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 334,
+    "question": "What scheduling adjustment is recommended for a diabetic patient?",
+    "options": { "A": "Late evening appointments after skipping meals", "B": "Morning appointments after the patient has eaten and taken medication", "C": "Long 4-hour afternoon appointments", "D": "Only emergency weekend appointments" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 335,
+    "question": "What should a dental assistant do regarding a medically compromised patient's prescribed medication?",
+    "options": { "A": "Stop anticoagulants 3 days before surgery on their own", "B": "Double the patient's insulin before treatment", "C": "Never withhold or change medication yourself; flag it in the history for the dentist to decide with the physician", "D": "Substitute medication with over-the-counter painkillers" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 336,
+    "question": "When verbal words and non-verbal signals (posture, eye contact, tone) conflict, which do patients generally believe?",
+    "options": { "A": "Verbal words", "B": "Non-verbal signals", "C": "Written leaflets only", "D": "Neither" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 337,
+    "question": "What is 'closed-loop communication' within the dental team?",
+    "options": { "A": "Speaking only through written emails", "B": "The receiver repeats the instruction back so errors are caught", "C": "Avoiding eye contact during procedures", "D": "Giving instructions only at the end of the day" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 338,
+    "question": "Which anxiety-management technique uses 'tell-show-do' and an agreed stop-signal (such as raising a hand)?",
+    "options": { "A": "General anesthesia", "B": "Behavioral management for dental anxiety (especially children)", "C": "Emergency CPR", "D": "Surgical scrubbing" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 339,
+    "question": "What is the best way to handle a language barrier with a patient during a dental visit?",
+    "options": { "A": "Use a young child relative to interpret", "B": "Use a professional interpreter where needed and confirm understanding with teach-back", "C": "Speak very loudly in English", "D": "Skip explaining the treatment plan" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 340,
+    "question": "How many key messages should ideally be given during a patient education visit so the patient remembers them?",
+    "options": { "A": "One or two key messages", "B": "At least ten detailed topics", "C": "A 30-minute lecture covering everything", "D": "Zero verbal messages" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 341,
+    "question": "Which ethical principle describes the patient's right to make their own decisions (informed consent or refusal)?",
+    "options": { "A": "Beneficence", "B": "Non-maleficence", "C": "Autonomy", "D": "Justice" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 342,
+    "question": "Which ethical principle means 'act in the patient's best interest'?",
+    "options": { "A": "Beneficence", "B": "Veracity", "C": "Justice", "D": "Confidentiality" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 343,
+    "question": "Which ethical principle means 'do no harm'?",
+    "options": { "A": "Autonomy", "B": "Non-maleficence", "C": "Veracity", "D": "Justice" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 344,
+    "question": "Which ethical principle requires dental professionals to treat all patients fairly?",
+    "options": { "A": "Justice", "B": "Veracity", "C": "Confidentiality", "D": "Beneficence" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 345,
+    "question": "Which ethical principle means 'tell the truth'?",
+    "options": { "A": "Autonomy", "B": "Non-maleficence", "C": "Veracity", "D": "Justice" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 346,
+    "question": "How must a correction be made to an error in a patient's dental record?",
+    "options": { "A": "Delete or erase the original entry completely", "B": "Use correction fluid (white-out) over the mistake", "C": "Make a dated, signed addition without deleting the original entry", "D": "Tear out the page and rewrite it" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 347,
+    "question": "Who legally owns the physical dental records?",
+    "options": { "A": "The patient's employer", "B": "The dental practice", "C": "The insurance company", "D": "The laboratory technician" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 348,
+    "question": "What is the legal term for ending patient care without proper notice or referral?",
+    "options": { "A": "Malpractice", "B": "Abandonment", "C": "Veracity", "D": "Battery" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 349,
+    "question": "Which of the following tasks is strictly OUTSIDE a dental assistant's scope of practice?",
+    "options": { "A": "Passing instruments during a restoration", "B": "Seating the patient and taking a medical history update", "C": "Diagnosing disease, interpreting X-rays for the patient, and prescribing medication", "D": "Preparing the operatory with barriers" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 350,
+    "question": "Which aspect of a dental assistant's daily conduct is considered part of professional ethics in practice?",
+    "options": { "A": "Wearing strong perfume or cologne", "B": "Keeping fingernails long and painted", "C": "Good grooming, personal cleanliness, short clean nails, and hair tied back", "D": "Wearing casual street clothes instead of a uniform" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 351,
+    "question": "In the Universal numbering system, how are permanent teeth numbered?",
+    "options": { "A": "1 to 20 starting at the lower left", "B": "1 to 32 starting at the upper right third molar", "C": "11 to 48 starting at the midline", "D": "A to T starting at the upper left" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 352,
+    "question": "What is the first permanent tooth to erupt in the mouth, often referred to as the \"6-year molar\"?",
+    "options": { "A": "Maxillary first premolar", "B": "Mandibular central incisor", "C": "Mandibular first molar", "D": "Maxillary canine" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 353,
+    "question": "In a complete permanent dentition, how many teeth are present in each quadrant?",
+    "options": { "A": "5", "B": "6", "C": "8", "D": "10" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 354,
+    "question": "Which of the following tissues covers the anatomical crown of a tooth?",
+    "options": { "A": "Cementum", "B": "Dentin", "C": "Enamel", "D": "Periodontal ligament" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 355,
+    "question": "Which specialized cells are responsible for forming dentin?",
+    "options": { "A": "Ameloblasts", "B": "Odontoblasts", "C": "Cementoblasts", "D": "Osteoclasts" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 356,
+    "question": "Which structure allows nerves and blood vessels to enter the dental pulp?",
+    "options": { "A": "Cementoenamel junction", "B": "Apical foramen", "C": "Gingival sulcus", "D": "Incisal edge" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 357,
+    "question": "What is the part of the tooth that is visible inside the oral cavity called?",
+    "options": { "A": "Anatomical crown", "B": "Clinical crown", "C": "Root apex", "D": "Alveolar socket" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 358,
+    "question": "Which four tissues together make up the periodontium (supporting structures of the tooth)?",
+    "options": { "A": "Enamel, dentin, pulp, and cementum", "B": "Periodontal ligament, alveolar bone, cementum, and gingiva", "C": "Hard palate, soft palate, uvula, and tongue", "D": "Free gingiva, cheek mucosa, salivary gland, and frenum" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 359,
+    "question": "What is the name of the mandibular division of the trigeminal nerve (CN V3) branch that anesthetizes lower teeth?",
+    "options": { "A": "Stensen's nerve", "B": "Inferior alveolar nerve", "C": "Facial nerve", "D": "Wharton's nerve" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 360,
+    "question": "Which anatomical structure is located directly above the roots of the maxillary posterior teeth?",
+    "options": { "A": "Mandibular canal", "B": "Maxillary sinus", "C": "Mental foramen", "D": "Genial tubercle" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 361,
+    "question": "Where is the temporomandibular joint (TMJ) located?",
+    "options": { "A": "Behind the soft palate", "B": "In front of the ear", "C": "Under the tongue", "D": "Between the two central incisors" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 362,
+    "question": "What is the space between the cheeks or lips and the teeth called?",
+    "options": { "A": "Embrasure", "B": "Vestibule", "C": "Sulcus", "D": "Fauces" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 363,
+    "question": "In Angle's classification of occlusion, which class represents a normal molar relationship?",
+    "options": { "A": "Class I", "B": "Class II", "C": "Class III", "D": "Class IV" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 364,
+    "question": "What does the term \"overbite\" describe?",
+    "options": { "A": "Horizontal overlap of the upper incisors over the lower incisors", "B": "Vertical overlap of the upper incisors over the lower incisors", "C": "Upper tooth sitting inside the lower tooth", "D": "Front teeth that do not touch" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 365,
+    "question": "Which term describes an upper tooth sitting inside the lower tooth when the patient bites down?",
+    "options": { "A": "Open bite", "B": "Overjet", "C": "Crossbite", "D": "Overbite" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 366,
+    "question": "What is the dental term for the surface of an anterior tooth facing the lips?",
+    "options": { "A": "Buccal", "B": "Labial", "C": "Lingual", "D": "Occlusal" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 367,
+    "question": "What is the chewing surface of posterior teeth called?",
+    "options": { "A": "Incisal", "B": "Occlusal", "C": "Mesial", "D": "Distal" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 368,
+    "question": "What is the junction of two tooth surfaces called?",
+    "options": { "A": "Point angle", "B": "Line angle", "C": "Contact area", "D": "Embrasure" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 369,
+    "question": "Which of the following is strictly outside the dental assistant's clinical responsibilities?",
+    "options": { "A": "Passing instruments during treatment", "B": "Taking sterilization spore tests", "C": "Diagnosing dental disease and changing the treatment plan", "D": "Applying topical barriers to the operatory" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 370,
+    "question": "What is the operating zone for a right-handed dentist on the clock face?",
+    "options": { "A": "2 to 4 o'clock", "B": "4 to 7 o'clock", "C": "7 to 12 o'clock", "D": "12 to 2 o'clock" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 371,
+    "question": "What is the primary role of the wedge during a Class II amalgam restoration?",
+    "options": { "A": "To polish the occlusal surface", "B": "To hold the matrix band tightly and separate teeth slightly", "C": "To mix the dental alloy", "D": "To isolate the tongue from saliva" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 372,
+    "question": "Which surgical instrument is used to control bleeding by clamping blood vessels during oral surgery?",
+    "options": { "A": "Bone file", "B": "Hemostat", "C": "Spoon excavator", "D": "Burnisher" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 373,
+    "question": "In prosthodontics, what is a titanium fixture placed directly into the alveolar bone to support a crown called?",
+    "options": { "A": "Fixed bridge", "B": "Dental implant", "C": "Removable partial denture", "D": "Provisional crown" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 374,
+    "question": "Which type of dental prosthesis is cemented in place and cannot be removed by the patient?",
+    "options": { "A": "Removable partial denture", "B": "Complete denture", "C": "Fixed crown or bridge", "D": "Night guard" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 375,
+    "question": "In orthodontics, what is placed between posterior teeth before cementing bands?",
+    "options": { "A": "Archwires", "B": "Separators", "C": "Brackets", "D": "Elastic ligatures" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 376,
+    "question": "Which nerve block anesthetizes the mandibular teeth, lingual tissues, and anterior two-thirds of the tongue on that side?",
+    "options": { "A": "Middle superior alveolar block", "B": "Anterior superior alveolar block", "C": "Inferior alveolar nerve block", "D": "Greater palatine block" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 377,
+    "question": "What does the dental root \"odont-\" or \"dent-\" mean?",
+    "options": { "A": "Gum", "B": "Root", "C": "Tooth", "D": "Bone" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 378,
+    "question": "What does the dental root \"gingiv-\" refer to?",
+    "options": { "A": "Tooth", "B": "Gum", "C": "Tongue", "D": "Lip" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 379,
+    "question": "What does the prefix \"peri-\" mean in dental terminology?",
+    "options": { "A": "Inside", "B": "Around", "C": "Below", "D": "Without" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 380,
+    "question": "What does the prefix \"endo-\" mean?",
+    "options": { "A": "Outside", "B": "Between", "C": "Inside", "D": "Above" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 381,
+    "question": "What does the suffix \"-plasty\" mean in terms like alveoloplasty?",
+    "options": { "A": "Inflammation", "B": "Surgical shaping", "C": "Cutting into", "D": "Pain" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 382,
+    "question": "What does the suffix \"-algia\" mean?",
+    "options": { "A": "Study of", "B": "Removal", "C": "Pain", "D": "Shaping" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 383,
+    "question": "What is the term for the expected outcome of a disease or treatment?",
+    "options": { "A": "Etiology", "B": "Diagnosis", "C": "Prognosis", "D": "Prophylaxis" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 384,
+    "question": "What is the term for the cause of a disease?",
+    "options": { "A": "Etiology", "B": "Prognosis", "C": "Gingivitis", "D": "Bruxism" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 385,
+    "question": "Which impression tray is manufactured in standard sizes for general use rather than custom-made for one patient?",
+    "options": { "A": "Custom tray", "B": "Stock tray", "C": "Bite rim tray", "D": "Temporary crown tray" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 386,
+    "question": "Which gypsum product is classified as Type V?",
+    "options": { "A": "Weakest study cast plaster", "B": "Standard denture stone", "C": "High-strength, high-expansion die stone", "D": "Impression plaster" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 387,
+    "question": "Which dental cement is primarily used to bond all-ceramic crowns and veneers?",
+    "options": { "A": "Zinc phosphate", "B": "Zinc oxide-eugenol", "C": "Resin cement", "D": "Calcium hydroxide" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 388,
+    "question": "Which dental material is placed as a liner in deep cavities to stimulate reparative dentin?",
+    "options": { "A": "Baseplate wax", "B": "Calcium hydroxide", "C": "Alginate", "D": "Amalgam" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 389,
+    "question": "Which metals are combined with mercury to form dental amalgam alloy?",
+    "options": { "A": "Gold, platinum, and lead", "B": "Silver, tin, copper, and zinc", "C": "Titanium, aluminum, and iron", "D": "Nickel, cobalt, and chromium" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 390,
+    "question": "What is the primary purpose of a provisional (temporary) crown?",
+    "options": { "A": "To permanently replace the tooth root", "B": "To protect a prepared tooth while the lab fabricates the final crown", "C": "To bleach the adjacent teeth", "D": "To hold the rubber dam in place" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 391,
+    "question": "Which dental material is commonly used to fabricate denture bases and custom trays?",
+    "options": { "A": "Inlay wax", "B": "Acrylic resin", "C": "Glass ionomer", "D": "Zinc oxide-eugenol" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 392,
+    "question": "What is the main advantage of porcelain/ceramic crowns and veneers?",
+    "options": { "A": "They are unbreakable and flexible", "B": "They are aesthetic, wear-resistant, and color-stable", "C": "They release high levels of fluoride", "D": "They can be mixed directly in an amalgamator" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 393,
+    "question": "In the dental office, what is the single most important precaution for preventing cross-infection with dental materials?",
+    "options": { "A": "Reusing leftover mixed cement", "B": "Checking expiry dates and never using expired materials on a patient", "C": "Mixing alginate in hot water", "D": "Storing all materials in open trays" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 394,
+    "question": "What is the primary function of the developer solution during manual film processing?",
+    "options": { "A": "To remove unexposed crystals", "B": "To convert exposed crystals into visible black metallic silver", "C": "To dry the film completely", "D": "To protect the film from safelight" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 395,
+    "question": "What is the role of the fixer solution in manual X-ray film processing?",
+    "options": { "A": "To harden the emulsion and remove unexposed crystals", "B": "To initiate image contrast", "C": "To rinse away soap", "D": "To warm the film" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 396,
+    "question": "When handling dental X-ray films in the darkroom before processing, how should you hold them?",
+    "options": { "A": "Flat between your palms", "B": "By the edges only", "C": "With heavy-duty utility gloves coated in oil", "D": "Under bright white light" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 397,
+    "question": "Which of the following is the primary goal of a dental assistant's communication with an anxious patient?",
+    "options": { "A": "To rush through the appointment quietly", "B": "To use plain, calm language and explain each step before it happens", "C": "To use complex medical jargon to sound authoritative", "D": "To ignore the patient's concerns" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 398,
+    "question": "Which communication technique involves facing the patient, not interrupting, and summarizing back what you heard?",
+    "options": { "A": "Closed-loop communication", "B": "Active listening", "C": "Tell-show-do", "D": "Teach-back" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 399,
+    "question": "Which technique asks the patient to explain or demonstrate home-care instructions back to confirm understanding?",
+    "options": { "A": "Active listening", "B": "Teach-back", "C": "Empathy", "D": "Informed refusal" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 400,
+    "question": "Which post-operative instruction should be given to a patient after a tooth extraction?",
+    "options": { "A": "Drink through a straw for the first 24 hours", "B": "Rinse vigorously and spit frequently", "C": "Bite on damp gauze for 30–45 minutes and avoid straws, vigorous rinsing, and smoking", "D": "Eat hard, hot, crunchy foods immediately" },
+    "correctAnswer": "C"
+  }
+]

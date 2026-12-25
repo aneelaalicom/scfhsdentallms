@@ -1,0 +1,6 @@
+{
+  "name": "SCFHS Dental Assistant LMS Portal",
+  "description": "Private Dental Assistant MCQ preparation learning management portal for Saudi Commission for Health Specialties exam practice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

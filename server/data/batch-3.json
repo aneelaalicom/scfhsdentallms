@@ -1,0 +1,602 @@
+[
+  {
+    "id": 201,
+    "question": "What is the main purpose of inverting a rubber dam around the teeth during placement?",
+    "options": { "A": "To stabilize the matrix band", "B": "To prevent saliva leakage around the teeth", "C": "To prevent the clamp from opening", "D": "To protect the adjacent tooth from etching" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 202,
+    "question": "Which diagnostic test provides a definitive diagnosis of oral cancer?",
+    "options": { "A": "Bleeding on probing", "B": "Complete blood count", "C": "Performing a biopsy", "D": "Visual inspection under white light" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 203,
+    "question": "Which nerve provides sensory innervation to the teeth and most of the mouth?",
+    "options": { "A": "Glossopharyngeal nerve", "B": "Trigeminal nerve", "C": "Facial nerve", "D": "Hypoglossal nerve" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 204,
+    "question": "What does an acid etchant remove from the tooth surface in preparation for dental bonding?",
+    "options": { "A": "Dentinal pulp", "B": "Smear layer", "C": "Enamel rods completely", "D": "Cementum" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 205,
+    "question": "When assisting with final impressions for a crown and bridge preparation, which viscosity of elastomeric impression material is applied first directly onto the prepared teeth?",
+    "options": { "A": "Light-bodied", "B": "Regular-bodied", "C": "Heavy-bodied", "D": "Extra heavy-bodied" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 206,
+    "question": "Which factor influences the light-curing time required for a composite resin restoration?",
+    "options": { "A": "The etching time used", "B": "The shade of the restorative material", "C": "The rinsing time", "D": "The type of saliva ejector" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 207,
+    "question": "When preparing a tooth for provisional (temporary) coverage using a custom matrix, what step must be done first?",
+    "options": { "A": "Placing the gingival retraction cord", "B": "Taking a preliminary impression", "C": "Cementing the permanent crown", "D": "Polishing the margins" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 208,
+    "question": "Which action may help reduce a patient's gag reflex during an alginate impression?",
+    "options": { "A": "Mixing the alginate slowly", "B": "Using warm water to mix the alginate so it sets faster", "C": "Overfilling the posterior part of the tray", "D": "Asking the patient to tilt their head all the way back" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 209,
+    "question": "On a Tofflemire matrix retainer, what is the function of the inner nut?",
+    "options": { "A": "To tighten or loosen the spindle in the diagonal slot vise", "B": "To adjust the size (diameter) of the matrix band loop", "C": "To hold the wooden wedge in place", "D": "To lock the occlusal surface" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 210,
+    "question": "Which instrument grasp involves holding the instrument in the palm with all four fingers wrapped around it and the thumb supporting it?",
+    "options": { "A": "Pen grasp", "B": "Modified pen grasp", "C": "Palm grasp", "D": "Reverse pen grasp" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 211,
+    "question": "Which part of a local anesthetic syringe locks into the rubber stopper of the cartridge so the dentist can aspirate?",
+    "options": { "A": "Barrel", "B": "Thumb ring", "C": "Harpoon", "D": "Finger grip" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 212,
+    "question": "During a Class II amalgam restoration, when is the wooden wedge typically removed?",
+    "options": { "A": "Before placing the amalgam", "B": "Before removing the matrix band and retainer", "C": "After removing the matrix band and retainer", "D": "At the next appointment" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 213,
+    "question": "Which medication is contraindicated in patients with peptic ulcers?",
+    "options": { "A": "Acetaminophen", "B": "Aspirin", "C": "Codeine", "D": "Morphine" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 214,
+    "question": "In the United States, what color are nitrous oxide gas cylinders coded?",
+    "options": { "A": "Green", "B": "White", "C": "Blue", "D": "Orange" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 215,
+    "question": "Which medication is commonly used as the drug of choice for dental and outpatient inflammatory pain?",
+    "options": { "A": "Morphine", "B": "Ibuprofen", "C": "Acetaminophen", "D": "Diazepam" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 216,
+    "question": "What is the most commonly used formulation and concentration of topical anesthetic in dentistry?",
+    "options": { "A": "20% lidocaine", "B": "5% benzocaine", "C": "20% benzocaine", "D": "2% epinephrine" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 217,
+    "question": "Why might an oral surgeon prescribe diazepam (Valium) before a molar extraction?",
+    "options": { "A": "To reduce postoperative bleeding", "B": "To relieve dental anxiety", "C": "To increase blood pressure", "D": "To speed up bone healing" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 218,
+    "question": "Which condition is a primary indication for nitrous oxide/oxygen inhalation analgesia?",
+    "options": { "A": "Nasal deformity", "B": "Dental anxiety", "C": "Severe bronchitis", "D": "Complete nasal congestion" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 219,
+    "question": "What is a dental restoration that is created directly inside the patient's mouth called?",
+    "options": { "A": "Indirect restoration", "B": "Direct restoration", "C": "Cast restoration", "D": "Provisional restoration" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 220,
+    "question": "By what primary mechanism does dental bonding attach composite resin to etched enamel?",
+    "options": { "A": "Creating a thick smear layer", "B": "Macromechanical undercuts", "C": "Micromechanical retention (resin tags)", "D": "Thermal expansion" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 221,
+    "question": "What is the term for a fluid's resistance to flow?",
+    "options": { "A": "Solubility", "B": "Viscosity", "C": "Density", "D": "Elasticity" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 222,
+    "question": "What is a chemical reaction called when a dental material gives off heat while mixing or setting?",
+    "options": { "A": "Endothermic reaction", "B": "Exothermic reaction", "C": "Thermal expansion", "D": "Polymerization shrinkage" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 223,
+    "question": "Which dental material is most frequently used to fabricate indirect esthetic veneers?",
+    "options": { "A": "Gold alloy", "B": "Porcelain (ceramic)", "C": "Amalgam", "D": "Zinc phosphate" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 224,
+    "question": "What is gypsum stone mixed with silica called?",
+    "options": { "A": "Model plaster", "B": "Die stone", "C": "Investment material", "D": "Porcelain" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 225,
+    "question": "How can a clinician tell when a poured gypsum cast is ready to be removed from the impression tray?",
+    "options": { "A": "It feels soft and glossy", "B": "It feels cool to the touch", "C": "It feels very hot and wet", "D": "It changes color to dark blue" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 226,
+    "question": "What forms the organic resin matrix of most composite resin restorative materials?",
+    "options": { "A": "Silica", "B": "Quartz", "C": "BIS-GMA", "D": "Ground glass" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 227,
+    "question": "Before applying topical fluoride gel or foam, what should the dental assistant do to the teeth?",
+    "options": { "A": "Etch them with phosphoric acid", "B": "Dry the teeth thoroughly", "C": "Coat them with cavity varnish", "D": "Polish them with amalgam" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 228,
+    "question": "Which tooth surface can be effectively cleaned by toothbrushing alone?",
+    "options": { "A": "Interproximal contacts", "B": "Deep occlusal pits", "C": "Smooth buccal surfaces", "D": "Subgingival pockets" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 229,
+    "question": "What is the FIRST step a dental assistant should take if a patient collapses in the waiting area?",
+    "options": { "A": "Start chest compressions immediately", "B": "Establish the level of responsiveness", "C": "Administer nitroglycerin", "D": "Move the patient to the dental chair" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 230,
+    "question": "Which clinical signs indicate that cardiac arrest has occurred?",
+    "options": { "A": "Coughing and mild dizziness", "B": "Absence of breathing and pulse", "C": "Sweating and shaking", "D": "High blood pressure and rash" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 231,
+    "question": "Which of the following is NOT required for valid informed consent?",
+    "options": { "A": "Nature of the condition and diagnosis", "B": "Proposed treatment and alternatives", "C": "Risks of declining treatment", "D": "Detailed list of the dentist's personal hobbies" },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 232,
+    "question": "During oral surgery, what should a dental assistant NEVER do to clear the extraction socket?",
+    "options": { "A": "Suction gently around the site", "B": "Wipe the tissue with sterile gauze", "C": "Blow compressed air into the socket", "D": "Keep the field well-lit" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 233,
+    "question": "If excess cement is NOT removed from the gingival margin after cementing a crown, what is the most likely result?",
+    "options": { "A": "Tooth whitening", "B": "Inflammation of the interdental papilla", "C": "Root resorption", "D": "Decreased overjet" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 234,
+    "question": "Which gypsum product requires the smallest water-to-powder ratio?",
+    "options": { "A": "Dental plaster (Type II)", "B": "Dental stone (Type III)", "C": "Die stone (Type IV)", "D": "Impression plaster" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 235,
+    "question": "Which condition causes a wedge-shaped cervical lesion due to occlusal flexure?",
+    "options": { "A": "Attrition", "B": "Abrasion", "C": "Erosion", "D": "Abfraction" },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 236,
+    "question": "What is the grating or grinding sound heard within a diseased temporomandibular joint (TMJ)?",
+    "options": { "A": "Trismus", "B": "Crepitus", "C": "Bruxism", "D": "Ankylosis" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 237,
+    "question": "If a patient's permanent tooth is completely avulsed (knocked out), which action should the assistant instruct the patient NOT to do?",
+    "options": { "A": "Keep the tooth moist in milk or saline", "B": "Scrub the tooth root vigorously to remove bacteria", "C": "Place the tooth gently back in the socket or cheek vestibule if appropriate", "D": "See the dentist immediately" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 238,
+    "question": "What is the name of the rounded elevation of bone covered with soft tissue behind the last maxillary molar?",
+    "options": { "A": "Retromolar pad", "B": "Maxillary tuberosity", "C": "Incisive papilla", "D": "Mental protuberance" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 239,
+    "question": "What is the palatine rugae?",
+    "options": { "A": "The junction of the hard and soft palates", "B": "Irregular ridges of hard tissue behind the incisive papilla on the hard palate", "C": "The soft tissue flap opposite the upper second molar", "D": "The space between the lips and teeth" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 240,
+    "question": "Where is Stensen's papilla (opening of the parotid duct) located?",
+    "options": { "A": "On the floor of the mouth under the tongue", "B": "On the buccal mucosa opposite the maxillary second molar", "C": "Directly behind the two maxillary central incisors", "D": "Behind the mandibular third molar" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 241,
+    "question": "Which anatomical landmark can ONLY be seen on a mandibular radiograph?",
+    "options": { "A": "Incisive foramen", "B": "Inverted Y", "C": "Mental foramen", "D": "Maxillary sinus" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 242,
+    "question": "When is the use of a thyroid collar contraindicated?",
+    "options": { "A": "Bitewing radiographs", "B": "Panoramic radiographs", "C": "Pediatric periapical radiographs", "D": "Anterior occlusal radiographs" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 243,
+    "question": "What is the maximum permissible annual occupational radiation dose (MPD) for a dental assistant?",
+    "options": { "A": "0.1 REM", "B": "0.5 REM", "C": "5 REMs", "D": "10 REMs" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 244,
+    "question": "What is the time period between radiation exposure and the appearance of observable biologic effects called?",
+    "options": { "A": "Radiosensitive period", "B": "Latent period", "C": "Acute period", "D": "Exposure period" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 245,
+    "question": "Which OSHA standard is designed to protect dental healthcare workers from occupational exposure to infectious diseases in blood and body fluids?",
+    "options": { "A": "Hazard Communication Standard", "B": "Bloodborne Pathogens Standard", "C": "Radiation Safety Standard", "D": "Ergonomics Standard" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 246,
+    "question": "How long must dental employers keep medical records for employees at risk of bloodborne pathogen exposure?",
+    "options": { "A": "Until the employee leaves the clinic", "B": "5 years after employment ends", "C": "The length of employment plus 30 years", "D": "10 years total" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 247,
+    "question": "Which type of disease occurs over a very large geographic area, often affecting multiple countries or continents?",
+    "options": { "A": "Endemic", "B": "Pandemic", "C": "Opportunistic", "D": "Latent" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 248,
+    "question": "What is the ideal temperature for manual radiographic developing solution?",
+    "options": { "A": "58°F", "B": "68°F", "C": "78°F", "D": "85°F" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 249,
+    "question": "What radiographic processing error causes cracking or a web-like pattern on the film emulsion due to a sudden large temperature change between developer and rinse water?",
+    "options": { "A": "Cone-cut", "B": "Reticulation", "C": "Herringbone effect", "D": "Foreshortening" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 250,
+    "question": "Which method of mounting intraoral radiographs is preferred by the ADA, with the raised (convex) dot facing toward the viewer?",
+    "options": { "A": "Lingual mounting", "B": "Labial mounting", "C": "Occlusal mounting", "D": "Diagonal mounting" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 251,
+    "question": "Which dental instrument is designed to detect caries, calculus, and rough margins on tooth surfaces?",
+    "options": { "A": "Mouth mirror", "B": "Explorer", "C": "Cotton pliers", "D": "Amalgam carrier" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 252,
+    "question": "What is the primary function of the mouth mirror during a dental examination?",
+    "options": { "A": "To remove soft carious dentin", "B": "Indirect vision, retraction, and reflecting light", "C": "To measure periodontal pocket depth", "D": "To condense amalgam" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 253,
+    "question": "Which instrument is used to carry small items such as cotton pellets or articulating paper into and out of the oral cavity?",
+    "options": { "A": "College (cotton) pliers", "B": "Spoon excavator", "C": "Gingival margin trimmer", "D": "Bone file" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 254,
+    "question": "What is the function of a gingival margin trimmer in restorative dentistry?",
+    "options": { "A": "To remove the rubber dam clamp", "B": "To plane the gingival floor of a cavity preparation", "C": "To mix dental cement", "D": "To polish composite resin" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 255,
+    "question": "Which surgical instrument is used to loosen a tooth from the periodontal ligament before applying forceps?",
+    "options": { "A": "Hemostat", "B": "Elevator", "C": "Bone file", "D": "Suture scissors" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 256,
+    "question": "Which characteristic describes a universal curette?",
+    "options": { "A": "Single cutting edge and pointed tip", "B": "Rounded back and toe with two cutting edges, used supra- and subgingivally", "C": "Flat working end used only for packing amalgam", "D": "Serrated blade used only for bone contouring" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 257,
+    "question": "In endodontics, what are sterile paper points used for?",
+    "options": { "A": "To obturate the root canal permanently", "B": "To dry the root canal after irrigation", "C": "To remove the coronal pulp chamber roof", "D": "To check occlusion" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 258,
+    "question": "Which material is used together with endodontic sealer to permanently obturate (fill) a root canal?",
+    "options": { "A": "Calcium hydroxide", "B": "Gutta-percha points", "C": "Zinc oxide-eugenol paste alone", "D": "Silver amalgam" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 259,
+    "question": "On which tooth is the rubber dam clamp typically placed?",
+    "options": { "A": "The tooth directly anterior to the treated tooth", "B": "The anchor tooth, usually one tooth distal to the tooth being treated", "C": "Only on the maxillary central incisors", "D": "On the opposing arch" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 260,
+    "question": "Where should the low-volume saliva ejector tip be placed during a dental procedure?",
+    "options": { "A": "Directly on the occlusal surface of the working tooth", "B": "Under the tongue on the floor of the mouth", "C": "Against the soft palate", "D": "Behind the maxillary third molar" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 261,
+    "question": "How should the high-volume evacuator (HVE) tip be positioned during a restorative procedure?",
+    "options": { "A": "Under the patient's tongue at all times", "B": "Close to the working tooth with the bevel parallel to the tooth surface", "C": "Outside the patient's lips", "D": "Pressed tightly against the gingival margin" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 262,
+    "question": "In the Universal numbering system, which tooth is #1?",
+    "options": { "A": "Maxillary right central incisor", "B": "Maxillary right third molar", "C": "Maxillary left third molar", "D": "Mandibular left third molar" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 263,
+    "question": "In the Universal numbering system, which tooth is #17?",
+    "options": { "A": "Maxillary left third molar", "B": "Mandibular left third molar", "C": "Mandibular right third molar", "D": "Mandibular left central incisor" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 264,
+    "question": "In the Universal numbering system, which tooth is #32?",
+    "options": { "A": "Maxillary right third molar", "B": "Mandibular left first molar", "C": "Mandibular right third molar", "D": "Mandibular right central incisor" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 265,
+    "question": "In the FDI two-digit system, what do the first digits 5, 6, 7, and 8 represent?",
+    "options": { "A": "Permanent dentition quadrants", "B": "Primary (deciduous) dentition quadrants", "C": "Supernumerary teeth", "D": "Impacted third molars" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 266,
+    "question": "In the FDI two-digit system, which tooth is 11?",
+    "options": { "A": "Upper right central incisor", "B": "Upper left central incisor", "C": "Lower right central incisor", "D": "Lower left first molar" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 267,
+    "question": "In the Palmer/Zsigmondy notation system, how are primary teeth identified within a quadrant symbol?",
+    "options": { "A": "Numbers 1 to 8", "B": "Numbers 1 to 5", "C": "Letters A to E", "D": "Letters F to J" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 268,
+    "question": "Which word root refers to the tongue?",
+    "options": { "A": "Cheil-", "B": "Gloss-", "C": "Stomat-", "D": "Oste-" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 269,
+    "question": "Which word root refers to the mouth?",
+    "options": { "A": "Odont-", "B": "Stomat-", "C": "Radicul-", "D": "Gingiv-" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 270,
+    "question": "What does the suffix '-ectomy' mean?",
+    "options": { "A": "Cutting into", "B": "Surgical removal", "C": "Surgical shaping", "D": "Pain" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 271,
+    "question": "What does the suffix '-otomy' mean?",
+    "options": { "A": "Inflammation", "B": "Cutting into", "C": "Study of", "D": "Removal" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 272,
+    "question": "What is the term for a spreading soft-tissue infection?",
+    "options": { "A": "Abscess", "B": "Cellulitis", "C": "Fistula", "D": "Calculus" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 273,
+    "question": "What is a drainage pathway leading from an abscess to the surface called?",
+    "options": { "A": "Cellulitis", "B": "Fistula (sinus tract)", "C": "Embrasure", "D": "Sulcus" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 274,
+    "question": "What does the term 'halitosis' mean?",
+    "options": { "A": "Dry mouth", "B": "Bad breath", "C": "Grinding of teeth", "D": "Gum inflammation" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 275,
+    "question": "Which type of dental gypsum is Type II plaster used for?",
+    "options": { "A": "Crown and bridge dies", "B": "Study casts and diagnostic models", "C": "Refractory investments", "D": "Bite registrations" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 276,
+    "question": "Which type of dental gypsum is Type III dental stone primarily used for?",
+    "options": { "A": "Denture working models", "B": "Wax patterns", "C": "Temporary fillings", "D": "Orthodontic brackets" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 277,
+    "question": "What happens to a gypsum product if excess water is added to the mix?",
+    "options": { "A": "It becomes stronger and denser", "B": "It becomes weaker and more porous", "C": "It sets instantaneously", "D": "It resists abrasion better" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 278,
+    "question": "Which impression material is classified as a reversible hydrocolloid?",
+    "options": { "A": "Alginate", "B": "Agar", "C": "Polysulfide", "D": "Polyether" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 279,
+    "question": "What happens to an alginate impression if it is soaked in water for too long?",
+    "options": { "A": "Syneresis (shrinks)", "B": "Imbibition (absorbs water and swells)", "C": "Polymerization", "D": "Calcification" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 280,
+    "question": "Which elastomeric impression material is known as PVS (addition silicone) and is valued for accuracy and dimensional stability?",
+    "options": { "A": "Alginate", "B": "Impression compound", "C": "Polyvinyl siloxane (addition silicone)", "D": "Baseplate wax" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 281,
+    "question": "What is the brand name/abbreviation for reinforced zinc oxide-eugenol cement?",
+    "options": { "A": "GIC", "B": "IRM", "C": "PVS", "D": "BIS-GMA" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 282,
+    "question": "Which dental wax is primarily used to construct bite rims for dentures?",
+    "options": { "A": "Sticky wax", "B": "Inlay wax", "C": "Baseplate wax", "D": "Utility wax" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 283,
+    "question": "What stock management rule should be followed for all dental materials?",
+    "options": { "A": "Last in, first out", "B": "First in, first out (rotate stock and check expiry dates)", "C": "Store all materials in direct sunlight", "D": "Use expired materials only for temporary fillings" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 284,
+    "question": "In dental radiography, what does kVp (kilovoltage peak) primarily control?",
+    "options": { "A": "Quantity of X-rays produced", "B": "Penetrating power and quality of the X-ray beam", "C": "Exposure time", "D": "Film speed" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 285,
+    "question": "In dental radiography, what do mA (milliamperage) and exposure time control?",
+    "options": { "A": "Wavelength of the beam", "B": "Quantity (number) of X-rays produced", "C": "Collimation size", "D": "Contrast scale exclusively" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 286,
+    "question": "On a dental radiograph, how do air, soft tissue, and dental caries appear?",
+    "options": { "A": "Radiopaque (white)", "B": "Radiolucent (dark)", "C": "Green", "D": "Blurry white" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 287,
+    "question": "On a dental radiograph, how do enamel, metal restorations, and dense cortical bone appear?",
+    "options": { "A": "Radiolucent (dark)", "B": "Radiopaque (white/light)", "C": "Clear blue", "D": "Completely invisible" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 288,
+    "question": "What radiographic error results from too LITTLE vertical angulation?",
+    "options": { "A": "Foreshortening", "B": "Elongation", "C": "Overlapping", "D": "Cone-cut" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 289,
+    "question": "Which radiographic view is large and ideal for locating impacted teeth, jaw fractures, or lesions in the palate?",
+    "options": { "A": "Bitewing", "B": "Periapical", "C": "Occlusal", "D": "Cephalometric" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 290,
+    "question": "Which imaging modality provides 3-D imaging for implants and impactions at a higher radiation dose?",
+    "options": { "A": "Bitewing", "B": "Panoramic", "C": "CBCT (Cone Beam Computed Tomography)", "D": "Periapical" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 291,
+    "question": "Which patient protective items shield against scattered radiation during intraoral radiography?",
+    "options": { "A": "Safety glasses only", "B": "Lead apron and thyroid collar", "C": "Heavy-duty utility gloves", "D": "Rubber dam sheet" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 292,
+    "question": "In the Spaulding classification, items that contact intact skin only (such as the dental chair or light handles) are classified as:",
+    "options": { "A": "Critical items", "B": "Semi-critical items", "C": "Non-critical items", "D": "Biohazard waste" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 293,
+    "question": "In the Spaulding classification, items that contact mucous membranes (such as mouth mirrors and condensers) are classified as:",
+    "options": { "A": "Critical items", "B": "Semi-critical items", "C": "Non-critical items", "D": "Disposable paper waste" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 294,
+    "question": "Which type of infection appears soon after exposure, lasts a short time, and is symptomatic?",
+    "options": { "A": "Chronic infection", "B": "Latent infection", "C": "Acute infection", "D": "Opportunistic infection" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 295,
+    "question": "Which microorganism is used in biological indicator (spore) tests to verify steam autoclave sterilization?",
+    "options": { "A": "Streptococcus mutans", "B": "Geobacillus stearothermophilus", "C": "Candida albicans", "D": "Staphylococcus aureus" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 296,
+    "question": "What do chemical indicators (such as autoclave tape or strips) confirm?",
+    "options": { "A": "Complete sterility of the instruments", "B": "Exposure to heat/sterilization conditions (not sterility itself)", "C": "Removal of all air from the chamber", "D": "Bacterial spore destruction" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 297,
+    "question": "What amount of fluoride toothpaste is recommended for children under age 3?",
+    "options": { "A": "A pea-sized amount", "B": "A smear / rice-grain size", "C": "A full ribbon covering the brush", "D": "None at all" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 298,
+    "question": "At approximately what ages are pit-and-fissure sealants most commonly placed on permanent first and second molars?",
+    "options": { "A": "Ages 2 and 4", "B": "Ages 6 and 12", "C": "Ages 18 and 25", "D": "Ages 3 and 8" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 299,
+    "question": "What is the normal adult blood pressure reading?",
+    "options": { "A": "90/50 mmHg", "B": "120/80 mmHg", "C": "150/100 mmHg", "D": "180/110 mmHg" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 300,
+    "question": "During which trimester of pregnancy is elective dental care generally safest to perform?",
+    "options": { "A": "First trimester", "B": "Second trimester", "C": "Late third trimester", "D": "Elective care is safe in the same way at all times" },
+    "correctAnswer": "B"
+  }
+]

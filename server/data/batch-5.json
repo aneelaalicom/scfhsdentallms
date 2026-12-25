@@ -1,0 +1,602 @@
+[
+  {
+    "id": 401,
+    "question": "In dental radiography, what does a panoramic radiograph show that a single bitewing cannot?",
+    "options": { "A": "Interproximal caries between molars", "B": "A survey of both the entire mandible and maxilla on one image", "C": "Fine details of a single root apex", "D": "Microleakage under a composite restoration" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 402,
+    "question": "Which anatomical landmark is seen on a mandibular incisor periapical radiograph?",
+    "options": { "A": "Maxillary sinus", "B": "Genial tubercle", "C": "Inverted Y", "D": "Incisive foramen" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 403,
+    "question": "What determines the speed of an intraoral dental X-ray film?",
+    "options": { "A": "The color of the plastic packet", "B": "The size of the silver halide crystals in the emulsion", "C": "The thickness of the lead foil backing", "D": "The temperature of the fixer solution" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 404,
+    "question": "What happens to a dental X-ray film if it is accidentally exposed to white light during the developing process?",
+    "options": { "A": "It turns completely clear", "B": "It turns black", "C": "It turns light green", "D": "It shows a herringbone pattern" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 405,
+    "question": "What is the purpose of the convex (raised) dot embossed on an intraoral X-ray film?",
+    "options": { "A": "To show where to hold the film with tongs", "B": "To determine film orientation and left/right mounting", "C": "To absorb scattered radiation", "D": "To filter out low-energy X-rays" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 406,
+    "question": "Which solution in an automatic X-ray film processor removes unexposed and undeveloped crystals from the emulsion?",
+    "options": { "A": "Developer", "B": "Fixer", "C": "Water", "D": "Replenisher" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 407,
+    "question": "What is a step-wedge used for in dental radiography quality control?",
+    "options": { "A": "To measure the patient's arch width", "B": "To check the strength of the processing solutions", "C": "To align the X-ray beam with the ring", "D": "To detect caries under crowns" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 408,
+    "question": "Which type of radiation exposure causes biological damage slowly over time before clinical effects are noticed?",
+    "options": { "A": "Acute exposure", "B": "Chronic/cumulative exposure", "C": "Instant exposure", "D": "Primary exposure only" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 409,
+    "question": "What is another name for secondary radiation created when the primary X-ray beam interacts with patient tissues?",
+    "options": { "A": "Controlled radiation", "B": "Scatter radiation", "C": "Collimated radiation", "D": "Filtered radiation" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 410,
+    "question": "Which device is worn by dental staff to measure the cumulative amount of occupational radiation exposure they receive?",
+    "options": { "A": "Collimator ring", "B": "Dosimeter badge (film badge)", "C": "Step-wedge", "D": "Thyroid collar" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 411,
+    "question": "Which combination of settings results in the LEAST radiation exposure to the patient?",
+    "options": { "A": "Slow film speed and low kVp", "B": "Slow film speed and high kVp", "C": "Fast film speed and low kVp", "D": "Fast film speed and high kVp" },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 412,
+    "question": "What should a dental assistant do immediately if they suspect the X-ray machine is malfunctioning?",
+    "options": { "A": "Adjust the collimator and continue taking images", "B": "Wait until the end of the day to check it", "C": "Immediately stop exposures and notify the dentist", "D": "Ask the patient to hold the tubehead steady" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 413,
+    "question": "Which horizontal anatomical line (from the top of the ear through the corner of the eye) is used to position a patient for a panoramic X-ray?",
+    "options": { "A": "Ala-tragus line", "B": "Frankfort plane", "C": "Midsagittal plane", "D": "Occlusal plane" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 414,
+    "question": "Which positioning error during a panoramic exposure results in a flat occlusal plane or reversed smile line?",
+    "options": { "A": "Chin tipped too low", "B": "Chin tipped too high", "C": "Head tilted to the left", "D": "Tongue pressed against the palate" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 415,
+    "question": "Why are aluminum filters placed inside the X-ray tubehead?",
+    "options": { "A": "To decrease image contrast", "B": "To remove low-energy rays and reduce patient radiation dose", "C": "To magnify the image on the sensor", "D": "To increase exposure time" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 416,
+    "question": "If the third molar does not appear on a mandibular molar periapical radiograph, how should the film be repositioned?",
+    "options": { "A": "Lower the film", "B": "Move the film forward toward the incisors", "C": "Move the film farther back in the mouth", "D": "Turn the film sideways" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 417,
+    "question": "What is the fuzzy, diffuse outline around the edge of a radiographic image called?",
+    "options": { "A": "Density", "B": "Penumbra", "C": "Contrast", "D": "Collimation" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 418,
+    "question": "Which radiograph is used to locate specific dental anomalies or sialoliths (salivary stones) in the floor of the mouth?",
+    "options": { "A": "Bitewing", "B": "Occlusal", "C": "Cephalometric", "D": "Periapical" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 419,
+    "question": "What happens to radiographic magnification if the distance between the tooth and the X-ray beam is decreased?",
+    "options": { "A": "Magnification decreases", "B": "Magnification increases", "C": "Contrast disappears", "D": "Image sharpness improves" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 420,
+    "question": "What characteristic will an intraoral radiograph show if there was insufficient time in the fixer solution?",
+    "options": { "A": "The film turns completely black", "B": "The film appears brown or yellow", "C": "The film shows a herringbone pattern", "D": "The film becomes elongated" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 421,
+    "question": "Which component of an X-ray tubehead surrounds the X-ray tube to prevent leakage of stray radiation?",
+    "options": { "A": "Oil bath", "B": "Metal (lead-lined) housing", "C": "Exposure button", "D": "Aiming ring" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 422,
+    "question": "What is the maximum recommended contact time that an ultrasonic scaler or polisher tip should stay on a single tooth surface?",
+    "options": { "A": "1 to 2 seconds", "B": "5 to 10 seconds", "C": "30 to 45 seconds", "D": "1 to 2 minutes" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 423,
+    "question": "How often should a manual toothbrush generally be replaced?",
+    "options": { "A": "Every week", "B": "Every 3 months (or when bristles fray)", "C": "Every year", "D": "Every 2 years" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 424,
+    "question": "How should dental floss be wrapped around the side of each tooth during flossing?",
+    "options": { "A": "Straight across in a flat line", "B": "In a C-shape hugging the tooth surface", "C": "Diagonally toward the back only", "D": "Twisted into a tight knot" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 425,
+    "question": "Approximately how many inches of floss should be pulled out when starting to floss?",
+    "options": { "A": "1 to 2 inches", "B": "2 to 4 inches", "C": "12 to 24 inches (1–2 feet)", "D": "4 to 6 feet" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 426,
+    "question": "What is the minimum recommended time a patient should spend brushing their teeth each session?",
+    "options": { "A": "30 seconds", "B": "1 minute", "C": "2 minutes", "D": "10 minutes" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 427,
+    "question": "How many times per day should a patient brush their teeth for routine oral hygiene?",
+    "options": { "A": "Once a week", "B": "Once a day", "C": "Twice a day", "D": "Six times a day" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 428,
+    "question": "Which dietary habit is better for preventing dental caries when consuming a sugary snack or drink?",
+    "options": { "A": "Sipping or eating it slowly over several hours", "B": "Consuming it all at once (preferably with a meal)", "C": "Eating it right before falling asleep without brushing", "D": "Holding it against the front teeth" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 429,
+    "question": "What is the primary mechanism by which whitening toothpastes lighten the appearance of teeth?",
+    "options": { "A": "Removing surface stains through mild abrasion", "B": "Chemically bleaching the dentin layer", "C": "Coating the teeth with permanent white resin", "D": "Etching the enamel with phosphoric acid" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 430,
+    "question": "Which condition is defined as an oral yeast (fungal) infection?",
+    "options": { "A": "Herpes simplex", "B": "Oral candidiasis", "C": "Staph infection", "D": "Measles" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 431,
+    "question": "Which disease can be transmitted through contaminated dental unit waterlines or water supplies?",
+    "options": { "A": "Tetanus", "B": "Legionnaires' disease", "C": "Primary herpes", "D": "Measles" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 432,
+    "question": "Which disease is caused by bacterial spores introduced into a wound?",
+    "options": { "A": "HIV", "B": "Hepatitis B", "C": "Tetanus", "D": "Influenza" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 433,
+    "question": "Which airborne infectious disease is a major global occupational risk for healthcare workers?",
+    "options": { "A": "HIV", "B": "Tuberculosis", "C": "Tetanus", "D": "Hepatitis C" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 434,
+    "question": "Which hepatitis virus should all dental healthcare personnel be vaccinated against?",
+    "options": { "A": "Hepatitis A", "B": "Hepatitis B", "C": "Hepatitis C", "D": "Hepatitis E" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 435,
+    "question": "What is a microorganism capable of causing disease called?",
+    "options": { "A": "Pathogen", "B": "Antibody", "C": "Antigen", "D": "Syndrome" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 436,
+    "question": "Which bur and handpiece combination is most commonly used for removing soft carious dentin from a cavity preparation?",
+    "options": { "A": "#4 round bur in a low-speed handpiece", "B": "#330 bur in a high-speed handpiece", "C": "#56 bur in a high-speed handpiece", "D": "#702 bur in a low-speed handpiece" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 437,
+    "question": "What is the primary benefit of using a pre-prepared tray setup in the dental operatory?",
+    "options": { "A": "It eliminates the need to sterilize instruments", "B": "It can be assembled for specific procedures to save time and improve efficiency", "C": "It reduces the required radiation dose", "D": "It replaces the need for PPE" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 438,
+    "question": "When a right-handed dentist uses a high-speed handpiece during tooth preparation, what is the primary purpose of the air/water syringe used by the assistant?",
+    "options": { "A": "To eliminate the need for a suction tip", "B": "To aid as a coolant for temperature protection and keep the mirror clear", "C": "To etch the enamel surface", "D": "To cure composite resin" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 439,
+    "question": "Which dental material generally has the shortest shelf life among the following?",
+    "options": { "A": "Stainless steel needles", "B": "Local anesthetics", "C": "Non-impregnated retraction cord", "D": "Sticky wax" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 440,
+    "question": "Large amounts of salicylates (such as aspirin) are most likely to affect a patient's:",
+    "options": { "A": "Response to topical fluoride", "B": "Bleeding and clotting time", "C": "Color perception of composite shades", "D": "Tolerance to alginate impressions" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 441,
+    "question": "Which over-the-counter medication can inadvertently increase a patient's blood pressure and heart rate?",
+    "options": { "A": "Acetaminophen", "B": "Over-the-counter cold/decongestant medication", "C": "Vitamin C", "D": "Antacids" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 442,
+    "question": "Which vasoconstrictor or anesthetic component may be contraindicated in a patient with severe uncontrolled hypertension?",
+    "options": { "A": "Fluoride", "B": "Levonordefrin (vasoconstrictor)", "C": "Plain distilled water", "D": "Topical benzocaine" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 443,
+    "question": "Where should a cotton roll be placed to control saliva flow from the parotid duct?",
+    "options": { "A": "On the lingual side of the mandibular arch under the tongue", "B": "In the maxillary vestibule opposite the maxillary second molar", "C": "In the mandibular vestibule opposite the central incisors", "D": "Behind the maxillary third molar on the hard palate" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 444,
+    "question": "Which position should the patient's arm be in when measuring blood pressure?",
+    "options": { "A": "Hanging straight down below the chair", "B": "Slightly flexed, with the forearm supported at heart level", "C": "Held straight up above the head", "D": "Crossed tightly over the chest" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 445,
+    "question": "What is considered an average resting pulse rate range for a healthy adult?",
+    "options": { "A": "40–60 beats per minute", "B": "60–80 (or 60–100) beats per minute", "C": "100–120 beats per minute", "D": "120–140 beats per minute" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 446,
+    "question": "Nitrous oxide analgesia is usually NOT recommended for patients who:",
+    "options": { "A": "Are apprehensive about treatment", "B": "Have nasal congestion (cannot breathe through the nose)", "C": "Have a sensitive gag reflex", "D": "Require a simple Class I restoration" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 447,
+    "question": "For oral evacuation during a maxillary anterior facial preparation, where is the HVE tip placed?",
+    "options": { "A": "To the facial of the tooth being prepared", "B": "To the lingual of the tooth being prepared", "C": "On the mandibular right posterior teeth", "D": "Outside the patient's cheek" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 448,
+    "question": "When selecting a stock tray for a preliminary maxillary impression, how far posteriorly should the tray extend?",
+    "options": { "A": "Only to the first molar", "B": "Behind the maxillary tuberosity / hamular notch", "C": "To the middle of the hard palate", "D": "To the canines only" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 449,
+    "question": "To ensure adequate lingual extension when seating a mandibular impression tray for diagnostic casts, what should the patient be instructed to do?",
+    "options": { "A": "Hold their breath", "B": "Elevate the tongue (lift it toward the roof of the mouth)", "C": "Drop the chin tightly to the chest", "D": "Bite down hard on the tray" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 450,
+    "question": "Which sign indicates a patient may be suffering from a partially obstructed airway?",
+    "options": { "A": "Complete silence with no chest movement", "B": "Wheezing or respiratory distress", "C": "Mild itching of the hands", "D": "Decreased overjet" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 451,
+    "question": "Which dental instrument is used to remove excess cement after a crown or orthodontic band is seated?",
+    "options": { "A": "Spoon excavator", "B": "Explorer or scaler", "C": "Amalgam carrier", "D": "Bone file" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 452,
+    "question": "What is the primary reason for placing a periodontal dressing over a surgical site?",
+    "options": { "A": "To permanently replace missing gingiva", "B": "To protect the surgical wound and aid patient comfort during healing", "C": "To bleach adjacent teeth", "D": "To hold the rubber dam clamp" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 453,
+    "question": "Which condition should NOT be present before placing a periodontal dressing over a surgical site?",
+    "options": { "A": "Bleeding under control", "B": "Surgical site thoroughly irrigated", "C": "Teeth and tissue free of excess oral fluids", "D": "All sutures already removed" },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 454,
+    "question": "What happens to enamel areas that are inadvertently etched during pit-and-fissure sealant placement?",
+    "options": { "A": "They remain permanently etched and rough", "B": "They remineralize from saliva", "C": "They immediately turn black", "D": "They become non-vital" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 455,
+    "question": "What is the primary purpose of placing utility wax along the periphery of a maxillary stock impression tray?",
+    "options": { "A": "To reduce the patient's gag reflex", "B": "To extend the tray and register the mucobuccal attachments", "C": "To make the alginate set faster", "D": "To protect the hard palate from heat" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 456,
+    "question": "In which area of the dentition is dental plaque most likely to accumulate?",
+    "options": { "A": "Smooth labial surfaces", "B": "Incisal edges", "C": "Proximal spaces and along the gingival margin", "D": "Cusp tips" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 457,
+    "question": "Which statement is correct regarding the light-curing of composite resin restorations?",
+    "options": { "A": "Under-curing is preferred to avoid overheating", "B": "Curing for a slightly longer time is preferred to under-curing", "C": "Shade has no effect on curing time", "D": "Moisture increases curing depth" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 458,
+    "question": "Which dietary adjustment generally has the greatest impact on controlling dental caries?",
+    "options": { "A": "Increasing protein intake", "B": "Decreasing the frequency of fermentable carbohydrate intake", "C": "Increasing vitamin C intake", "D": "Drinking milk before sleep" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 459,
+    "question": "What effect do acidic cola drinks commonly have on tooth enamel?",
+    "options": { "A": "Attrition", "B": "Erosion", "C": "Abrasion", "D": "Hypercalcification" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 460,
+    "question": "When should pit-and-fissure sealants be placed on permanent molars to be most effective?",
+    "options": { "A": "After proximal surfaces develop caries", "B": "Soon after the entire occlusal surface has erupted", "C": "Only after age 30", "D": "After placing amalgam restorations" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 461,
+    "question": "If a patient swallows a large amount of topical fluoride gel, what is the most likely acute symptom?",
+    "options": { "A": "Immediate tooth discoloration", "B": "Nausea and vomiting", "C": "Loss of hearing", "D": "Blurred vision" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 462,
+    "question": "Which clinical sign is an early indicator of gingivitis?",
+    "options": { "A": "Severe tooth mobility", "B": "Bleeding upon gentle probing", "C": "Deep infrabony pockets", "D": "Loss of alveolar bone" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 463,
+    "question": "Before a tooth extraction, what do patients with a history of rheumatic heart disease or specific high-risk cardiac conditions typically require when prescribed?",
+    "options": { "A": "Two days of bed rest", "B": "Prophylactic antibiotic therapy", "C": "Double the normal local anesthetic dose", "D": "An immediate blood transfusion" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 464,
+    "question": "Which communication type is conveyed through posture, eye contact, and facial expression?",
+    "options": { "A": "Verbal communication", "B": "Nonverbal communication", "C": "Written communication", "D": "Closed-loop communication" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 465,
+    "question": "A patient who loses consciousness immediately after receiving a local anesthetic injection is most likely experiencing:",
+    "options": { "A": "Syncope (fainting)", "B": "Acute myocardial infarction", "C": "Stroke", "D": "Severe periodontitis" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 466,
+    "question": "What does a blood pressure reading of 140/90 mmHg generally indicate in an adult?",
+    "options": { "A": "Normal blood pressure", "B": "Hypotension", "C": "Hypertension (elevated blood pressure)", "D": "Normal child blood pressure" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 467,
+    "question": "Which factor is important when taking an intraoral radiograph on a 6-year-old child compared to an adult?",
+    "options": { "A": "Longer exposure time", "B": "Shorter exposure time", "C": "Higher radiation dose", "D": "No lead apron is needed" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 468,
+    "question": "When using an aiming ring to align the PID (position-indicating device), the rim on the open end of the tube should be:",
+    "options": { "A": "Parallel to the ring", "B": "Perpendicular to the ring", "C": "At a 45-degree angle to the ring", "D": "Touching the patient's cheek" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 469,
+    "question": "What is the distal surface of the canine best observed on?",
+    "options": { "A": "Molar bitewing", "B": "Premolar bitewing", "C": "Central incisor periapical", "D": "Occlusal radiograph" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 470,
+    "question": "Which anatomical landmark is NOT normally visible on a mandibular molar periapical radiograph?",
+    "options": { "A": "External oblique ridge", "B": "Mental foramen", "C": "Mandibular canal", "D": "Mylohyoid ridge" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 471,
+    "question": "What is the very first step in manual X-ray film processing?",
+    "options": { "A": "Fixing", "B": "Rinsing", "C": "Developing", "D": "Drying" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 472,
+    "question": "Which cells are among the most easily destroyed or altered by ionizing radiation?",
+    "options": { "A": "Bone cells", "B": "Blood-forming cells (bone marrow)", "C": "Mature nerve cells", "D": "Enamel prisms" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 473,
+    "question": "Where should intraoral radiographs be mounted for viewing?",
+    "options": { "A": "On a clean, flat light box (viewbox)", "B": "In the darkroom under a safelight", "C": "On a wet countertop", "D": "Inside the sterilization pouch" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 474,
+    "question": "Which of the following causes unnecessary radiation exposure to patients EXCEPT:",
+    "options": { "A": "Frequent retakes", "B": "Optimum film processing", "C": "Slow-speed film", "D": "Uncollimated scatter radiation" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 475,
+    "question": "What is the primary role of the dental assistant in preventive dentistry?",
+    "options": { "A": "Diagnosing oral cancer", "B": "Educating patients on oral hygiene and assisting with preventive procedures", "C": "Performing surgical extractions", "D": "Prescribing systemic fluoride tablets" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 476,
+    "question": "Which type of dental restoration is fabricated outside the mouth in a dental laboratory and cemented into place?",
+    "options": { "A": "Direct restoration", "B": "Indirect restoration", "C": "Temporary restoration", "D": "Amalgam restoration" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 477,
+    "question": "What happens when contaminants such as saliva or blood are not removed before bonding a restoration?",
+    "options": { "A": "Bond strength doubles", "B": "Microleakage occurs", "C": "The enamel becomes harder", "D": "Polymerization speeds up" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 478,
+    "question": "Which instrument is used first to remove soft decay during a cavity preparation?",
+    "options": { "A": "Burnisher", "B": "Spoon excavator", "C": "Amalgam condenser", "D": "Articulating paper holder" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 479,
+    "question": "When passing an instrument to be used on the maxillary left third molar (#16 / FDI 28), which way should the working end be directed?",
+    "options": { "A": "Downward toward the mandibular teeth", "B": "Upward toward the maxillary teeth", "C": "Directly behind the patient's ear", "D": "Toward the patient's chin" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 480,
+    "question": "Which of the following cements has anticariogenic properties due to fluoride release?",
+    "options": { "A": "Zinc phosphate", "B": "Zinc oxide-eugenol", "C": "Glass ionomer", "D": "Resin cement" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 481,
+    "question": "What is the purpose of mechanical monitoring of a sterilizer?",
+    "options": { "A": "To test for bacterial spores", "B": "To check time, temperature, and pressure gauges during each cycle", "C": "To verify air removal in prevacuum units", "D": "To change the pH of the indicator" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 482,
+    "question": "Which type of waste container is used for disposable contaminated sharp objects like needles and scalpel blades?",
+    "options": { "A": "Regular paper trash bag", "B": "Puncture-resistant biohazard sharps container", "C": "Amalgam waste jar", "D": "Cloth laundry bag" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 483,
+    "question": "Which technique is considered safer than hand-scrubbing contaminated instruments because it minimizes handling and puncture injuries?",
+    "options": { "A": "Rinsing under hot tap water by hand", "B": "Using an ultrasonic cleaner or instrument washer", "C": "Wiping with dry gauze", "D": "Boiling instruments in an open pan" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 484,
+    "question": "Which dental specialty focuses on the surgical treatment of defects, injuries, and tooth extractions?",
+    "options": { "A": "Oral and maxillofacial surgery", "B": "Orthodontics", "C": "Endodontics", "D": "Periodontics" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 485,
+    "question": "Which dental specialty deals with the correction and prevention of misaligned teeth and jaws?",
+    "options": { "A": "Periodontics", "B": "Orthodontics", "C": "Prosthodontics", "D": "Oral pathology" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 486,
+    "question": "Which term describes the complete set of teeth that begin to appear in infancy?",
+    "options": { "A": "Permanent teeth", "B": "Primary (deciduous) teeth", "C": "Secondary teeth", "D": "Succedaneous teeth" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 487,
+    "question": "What does the dental abbreviation \"CDA\" commonly stand for?",
+    "options": { "A": "Certified Dentists of America", "B": "Certified Dental Assistant", "C": "Clinical Dental Associate", "D": "Chartered Dental Advisor" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 488,
+    "question": "What is the primary role of a circulating assistant in six-handed dentistry?",
+    "options": { "A": "Performing root canal therapy", "B": "Acting as an extra pair of hands to fetch supplies and assist the team", "C": "Diagnosing periodontal pockets", "D": "Prescribing postoperative antibiotics" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 489,
+    "question": "Which combining form or prefix means \"tooth\"?",
+    "options": { "A": "Osseo-", "B": "Denti- / Odont-", "C": "Gingivo-", "D": "Gloss-" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 490,
+    "question": "Which teeth are commonly referred to as \"eye teeth\"?",
+    "options": { "A": "Premolars", "B": "Canines", "C": "Incisors", "D": "Molars" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 491,
+    "question": "When a mouth is divided into four equal sections (upper right, upper left, lower left, lower right), each section is called a:",
+    "options": { "A": "Sextant", "B": "Quadrant", "C": "Arch", "D": "Embrasure" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 492,
+    "question": "Which surface of a tooth is closest to the midline of the body?",
+    "options": { "A": "Distal", "B": "Mesial", "C": "Buccal", "D": "Occlusal" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 493,
+    "question": "Which of the following is NOT a typical main component of a panoramic X-ray unit?",
+    "options": { "A": "Tubehead", "B": "Head positioner", "C": "Exposure controls", "D": "Amalgamator" },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 494,
+    "question": "What does a dentist's \"duty of care\" to a patient include?",
+    "options": { "A": "Being properly licensed", "B": "Using standard/accepted drugs and materials", "C": "Using reasonable skill", "D": "All of the above" },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 495,
+    "question": "Which of the following describes a situation where a patient has partial tooth loss?",
+    "options": { "A": "Completely edentulous", "B": "Partially edentulous", "C": "Malocclusion", "D": "Bruxism" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 496,
+    "question": "What is the recommended action if a conscious patient with a fully blocked airway is unable to cough or speak?",
+    "options": { "A": "Offer a glass of water", "B": "Perform back blows and abdominal thrusts per BLS protocol", "C": "Place the patient supine with feet elevated", "D": "Wait for the patient to fall asleep" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 497,
+    "question": "Why is a patient's medical history updated at every dental visit?",
+    "options": { "A": "To avoid taking radiographs", "B": "To prevent emergencies by identifying new conditions, allergies, or medications", "C": "To replace informed consent", "D": "To calculate the appointment fee" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 498,
+    "question": "Which of the following is an example of a semi-critical item under the Spaulding classification?",
+    "options": { "A": "Scalpel blade", "B": "Mouth mirror / condenser / handpiece", "C": "Lead apron", "D": "Dental chair upholstery" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 499,
+    "question": "How should post-operative instructions (such as after an extraction) be delivered to a patient?",
+    "options": { "A": "Verbally only, as quickly as possible", "B": "Verbally AND in writing", "C": "Only if the patient calls later with pain", "D": "Written on a prescription pad without explanation" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 500,
+    "question": "Which statement best summarizes the core rule for dental assistants regarding scope of practice?",
+    "options": { "A": "Assistants may diagnose caries if the dentist is busy", "B": "Assistants work only within their license and training, under the dentist's supervision", "C": "Assistants may interpret radiographs for patients during routine visits", "D": "Assistants may adjust a patient's prescribed blood thinners before surgery" },
+    "correctAnswer": "B"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "question": "How many teeth are present in a complete permanent dentition?",
+    "options": { "A": "20", "B": "28", "C": "32", "D": "36" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 2,
+    "question": "How many teeth are present in a complete primary (deciduous) dentition?",
+    "options": { "A": "16", "B": "20", "C": "24", "D": "28" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 3,
+    "question": "Which permanent tooth is typically the first to erupt around age 6?",
+    "options": { "A": "Maxillary central incisor", "B": "Mandibular first molar", "C": "Maxillary first premolar", "D": "Mandibular canine" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 4,
+    "question": "Which primary tooth is usually the first to erupt at approximately 6 months of age?",
+    "options": { "A": "Mandibular central incisor", "B": "Maxillary lateral incisor", "C": "Mandibular first molar", "D": "Maxillary canine" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 5,
+    "question": "In the FDI two-digit numbering system, what tooth is 36?",
+    "options": { "A": "Upper right first molar", "B": "Upper left first molar", "C": "Lower left first molar", "D": "Lower right first molar" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 6,
+    "question": "In the Universal numbering system, primary tooth 'A' is the:",
+    "options": { "A": "Upper right central incisor", "B": "Upper right second primary molar", "C": "Lower right second primary molar", "D": "Upper left second primary molar" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 7,
+    "question": "Which tissue is the hardest tissue in the human body?",
+    "options": { "A": "Dentin", "B": "Cementum", "C": "Alveolar bone", "D": "Enamel" },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 8,
+    "question": "Which nerve serves as the main sensory nerve for the teeth and face?",
+    "options": { "A": "Facial nerve (CN VII)", "B": "Trigeminal nerve (CN V)", "C": "Glossopharyngeal nerve (CN IX)", "D": "Hypoglossal nerve (CN XII)" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 9,
+    "question": "Which salivary gland is the largest and opens near the maxillary second molar via Stensen's duct?",
+    "options": { "A": "Sublingual gland", "B": "Submandibular gland", "C": "Parotid gland", "D": "Minor labial gland" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 10,
+    "question": "What does the term 'overjet' describe?",
+    "options": { "A": "Vertical overlap of the upper incisors over the lower incisors", "B": "Horizontal overlap of the upper incisors over the lower incisors", "C": "A condition where the front teeth do not meet", "D": "An upper tooth sitting inside a lower tooth" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 11,
+    "question": "The surface of a posterior tooth that faces the cheek is called the:",
+    "options": { "A": "Lingual surface", "B": "Buccal surface", "C": "Mesial surface", "D": "Incisal surface" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 12,
+    "question": "The junction of three tooth surfaces is known as a:",
+    "options": { "A": "Line angle", "B": "Point angle", "C": "Contact area", "D": "Embrasure" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 13,
+    "question": "What is the depth of a healthy gingival sulcus?",
+    "options": { "A": "0.5 mm", "B": "1–3 mm", "C": "4–6 mm", "D": "7–9 mm" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 14,
+    "question": "For a right-handed dentist, where is the instrument transfer zone located on the clock?",
+    "options": { "A": "12 to 2 o'clock", "B": "2 to 4 o'clock", "C": "4 to 7 o'clock", "D": "7 to 12 o'clock" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 15,
+    "question": "Six-handed dentistry refers to a team consisting of the dentist, the chairside assistant, and the:",
+    "options": { "A": "Dental hygienist", "B": "Circulating assistant", "C": "Laboratory technician", "D": "Administrative assistant" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 16,
+    "question": "Which G.V. Black classification describes a cavity on the proximal surface of an anterior tooth that includes the incisal edge?",
+    "options": { "A": "Class I", "B": "Class II", "C": "Class III", "D": "Class IV" },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 17,
+    "question": "A G.V. Black Class V cavity is located on the:",
+    "options": { "A": "Pits and fissures of molars", "B": "Proximal surface of a posterior tooth", "C": "Gingival third of a tooth", "D": "Cusp tip or incisal edge" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 18,
+    "question": "Which forceps number is used as the universal maxillary extraction forceps?",
+    "options": { "A": "No. 150", "B": "No. 151", "C": "No. 17", "D": "No. 23" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 19,
+    "question": "Which forceps number is used as the universal mandibular extraction forceps?",
+    "options": { "A": "No. 150", "B": "No. 151", "C": "No. 18R", "D": "No. 53" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 20,
+    "question": "What is the primary reason a rubber dam is mandatory during endodontic (root canal) treatment?",
+    "options": { "A": "To whiten the tooth", "B": "To isolate the tooth and prevent aspiration or swallowing of instruments and irrigants", "C": "To reduce the time needed for local anesthesia", "D": "To replace the need for suction" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 21,
+    "question": "Which irrigant is most commonly used during root canal treatment to dissolve tissue and disinfect the canal?",
+    "options": { "A": "Normal saline only", "B": "Sodium hypochlorite 2.5–5.25%", "C": "Hydrogen peroxide 10%", "D": "Alcohol 70%" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 22,
+    "question": "What is the material most commonly used for direct pulp capping?",
+    "options": { "A": "Amalgam", "B": "Zinc phosphate", "C": "Calcium hydroxide", "D": "Baseplate wax" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 23,
+    "question": "After a simple tooth extraction, how long should the patient bite down on damp gauze?",
+    "options": { "A": "5–10 minutes", "B": "30–45 minutes", "C": "2–3 hours", "D": "Overnight" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 24,
+    "question": "A Tofflemire matrix band and retainer are used mainly to:",
+    "options": { "A": "Measure periodontal pocket depth", "B": "Replace the missing proximal wall for a Class II amalgam restoration", "C": "Hold the rubber dam clamp in place", "D": "Retract the patient's cheek" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 25,
+    "question": "When passing a hand instrument to the dentist, the assistant should pass it:",
+    "options": { "A": "Tip-first over the patient's eyes", "B": "Handle-first, firmly, in the transfer zone over the patient's chest", "C": "Placed loosely on the bracket table", "D": "Only after the dentist finishes rinsing" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 26,
+    "question": "What color band identifies a local anesthetic cartridge containing 2% lidocaine with 1:100,000 epinephrine?",
+    "options": { "A": "Blue", "B": "Green", "C": "Red", "D": "Yellow" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 27,
+    "question": "During nitrous oxide/oxygen conscious sedation, the patient should receive 100% oxygen at the end of the procedure for 3–5 minutes to prevent:",
+    "options": { "A": "Hypertension", "B": "Diffusion hypoxia", "C": "Anaphylaxis", "D": "Hyperglycemia" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 28,
+    "question": "What is the recommended evacuation flow rate for a nitrous oxide scavenger system?",
+    "options": { "A": "10 L/min", "B": "25 L/min", "C": "45 L/min", "D": "90 L/min" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 29,
+    "question": "Which stage of general anesthesia is the undesirable excitement/delirium stage?",
+    "options": { "A": "Stage I", "B": "Stage II", "C": "Stage III", "D": "Stage IV" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 30,
+    "question": "What does the suffix '-itis' mean in dental terminology?",
+    "options": { "A": "Surgical removal", "B": "Pain", "C": "Inflammation", "D": "Study of" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 31,
+    "question": "What is the meaning of the term 'odontalgia'?",
+    "options": { "A": "Gum bleeding", "B": "Toothache (tooth pain)", "C": "Dry mouth", "D": "Bad breath" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 32,
+    "question": "Mineralized (hardened) dental plaque is called:",
+    "options": { "A": "Pellicle", "B": "Calculus", "C": "Materia alba", "D": "Biofilm" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 33,
+    "question": "What does the term 'xerostomia' refer to?",
+    "options": { "A": "Excess salivation", "B": "Dry mouth", "C": "Bad breath", "D": "Grinding of teeth" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 34,
+    "question": "What is the surgical removal of the tip (apex) of a tooth root called?",
+    "options": { "A": "Pulpectomy", "B": "Apicoectomy", "C": "Gingivectomy", "D": "Hemisection" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 35,
+    "question": "Wear of tooth structure caused by a chemical agent such as acid is called:",
+    "options": { "A": "Attrition", "B": "Abrasion", "C": "Erosion", "D": "Abfraction" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 36,
+    "question": "A patient who has no natural teeth at all is described as:",
+    "options": { "A": "Partially edentulous", "B": "Edentulous", "C": "Maloccluded", "D": "Impacted" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 37,
+    "question": "Calculus located above the gumline is known as:",
+    "options": { "A": "Subgingival calculus", "B": "Supragingival calculus", "C": "Periapical calculus", "D": "Interradicular calculus" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 38,
+    "question": "What effect does warm water have when mixing alginate impression material?",
+    "options": { "A": "It slows down the setting time", "B": "It makes the alginate set faster", "C": "It turns the alginate into a reversible hydrocolloid", "D": "It has no effect on setting time" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 39,
+    "question": "Within how many minutes should an alginate impression ideally be poured to prevent distortion?",
+    "options": { "A": "15–30 minutes", "B": "2–3 hours", "C": "12 hours", "D": "24 hours" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 40,
+    "question": "Which gypsum product is the strongest and is used to make dies for crowns?",
+    "options": { "A": "Type II plaster", "B": "Type III dental stone", "C": "Type IV high-strength die stone", "D": "Impression plaster" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 41,
+    "question": "Why should zinc oxide-eugenol (ZOE) NOT be placed directly under composite resin?",
+    "options": { "A": "It turns the composite black", "B": "Eugenol inhibits (blocks) composite polymerization", "C": "It makes the composite expand", "D": "It dissolves the enamel" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 42,
+    "question": "Which dental cement bonds chemically to tooth structure and releases fluoride?",
+    "options": { "A": "Zinc phosphate", "B": "Zinc oxide-eugenol", "C": "Glass ionomer cement (GIC)", "D": "Polycarbonate cement" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 43,
+    "question": "Which acid is commonly used to etch enamel before placing composite resin or sealants?",
+    "options": { "A": "2% hydrofluoric acid", "B": "37% phosphoric acid", "C": "10% citric acid", "D": "25% hydrochloric acid" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 44,
+    "question": "Which component of dental amalgam is the most toxic?",
+    "options": { "A": "Silver", "B": "Tin", "C": "Copper", "D": "Mercury" },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 45,
+    "question": "What is the most common reason a newly placed pit-and-fissure sealant is lost immediately?",
+    "options": { "A": "Wrong shade selection", "B": "Poor moisture control during placement", "C": "Using too much fluoride", "D": "Patient age" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 46,
+    "question": "Which radiograph is best suited for detecting interproximal caries and crestal bone levels?",
+    "options": { "A": "Periapical", "B": "Bitewing", "C": "Occlusal", "D": "Cephalometric" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 47,
+    "question": "What radiographic error results from too much vertical angulation?",
+    "options": { "A": "Elongation", "B": "Foreshortening", "C": "Overlapping", "D": "Cone-cut" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 48,
+    "question": "What radiographic error is caused by incorrect horizontal angulation?",
+    "options": { "A": "Foreshortening", "B": "Elongation", "C": "Overlapping of proximal surfaces", "D": "Blurred image" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 49,
+    "question": "What does the radiation protection acronym ALARA stand for?",
+    "options": { "A": "As Low As Reasonably Achievable", "B": "As Long As Radiographs Allow", "C": "At Levels Always Required Annually", "D": "As High As Readily Available" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 50,
+    "question": "Without a protective barrier, where should the operator stand during a dental X-ray exposure?",
+    "options": { "A": "Directly in front of the patient", "B": "Directly behind the tubehead", "C": "At least 2 m (6 ft) away at 90–135° to the beam", "D": "Next to the patient while holding the sensor" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 51,
+    "question": "What happens on a panoramic radiograph if the patient fails to hold their tongue against the palate?",
+    "options": { "A": "A white line appears over the mandibular incisors", "B": "A dark (radiolucent) band appears over the maxillary apices", "C": "The image becomes completely clear", "D": "The teeth appear elongated" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 52,
+    "question": "A radiograph that appears very white or light is most likely caused by:",
+    "options": { "A": "Over-exposure", "B": "Under-exposure or inadequate developing", "C": "Exposure to white light in the darkroom", "D": "Excessive fixing time" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 53,
+    "question": "Which dental imaging method generally delivers the lowest radiation dose to the patient?",
+    "options": { "A": "Conventional film without a holder", "B": "Digital sensor", "C": "Extra-long exposure film", "D": "CBCT for routine check-ups" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 54,
+    "question": "Which body tissues are most sensitive to ionizing radiation?",
+    "options": { "A": "Enamel and dentin", "B": "Bone marrow and reproductive cells", "C": "Hair and fingernails", "D": "Mature cortical bone" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 55,
+    "question": "What is the primary purpose of a lead collimator in an X-ray tubehead?",
+    "options": { "A": "To increase the radiation dose", "B": "To restrict the size of the X-ray beam", "C": "To hold the film in the patient's mouth", "D": "To cool the tubehead oil" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 56,
+    "question": "Which radiographic technique produces the most accurate image with the least distortion?",
+    "options": { "A": "Bisecting-angle technique", "B": "Paralleling technique", "C": "Occlusal technique", "D": "Panoramic technique" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 57,
+    "question": "What is the correct order of steps in manual X-ray film processing?",
+    "options": { "A": "Fixer → wash → developer → rinse → dry", "B": "Developer → rinse → fixer → wash → dry", "C": "Rinse → developer → wash → fixer → dry", "D": "Developer → fixer → dry → wash" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 58,
+    "question": "What radiographic error occurs when the X-ray beam is not centered on the film, leaving part of the film unexposed?",
+    "options": { "A": "Foreshortening", "B": "Elongation", "C": "Cone-cut", "D": "Herringbone effect" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 59,
+    "question": "Which film error appears if an intraoral film packet is placed backward in the patient's mouth?",
+    "options": { "A": "Blurred image", "B": "Herringbone effect", "C": "Overlapping contacts", "D": "Reticulation" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 60,
+    "question": "Which extraoral radiograph is used as a side view of the skull for orthodontic evaluation?",
+    "options": { "A": "Bitewing", "B": "Panoramic", "C": "Cephalometric", "D": "Occlusal" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 61,
+    "question": "What are the standard gravity-displacement autoclave sterilization parameters?",
+    "options": { "A": "100°C, 0 psi, 10 minutes", "B": "121–123°C, 15–17 psi, 30 minutes", "C": "160°C, 30 psi, 5 minutes", "D": "200°C, 15 psi, 60 minutes" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 62,
+    "question": "Which monitoring method gives the highest assurance that sterilization has occurred?",
+    "options": { "A": "Chemical indicator tape", "B": "Bowie-Dick test", "C": "Biological (spore) test", "D": "Pressure gauge reading" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 63,
+    "question": "How often should a biological (spore) test be run on a dental sterilizer?",
+    "options": { "A": "Once a year", "B": "Once a month", "C": "At least weekly (and with implant loads)", "D": "Only when the machine is repaired" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 64,
+    "question": "What is the Bowie-Dick test used for in a prevacuum sterilizer?",
+    "options": { "A": "To check water hardness", "B": "To check that air was removed from the chamber", "C": "To verify packaging seal strength", "D": "To measure chemical vapor concentration" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 65,
+    "question": "Under the Spaulding classification, suture needles and scalpel blades are classified as:",
+    "options": { "A": "Non-critical items", "B": "Semi-critical items", "C": "Critical items", "D": "Disposable general waste" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 66,
+    "question": "What is the correct order for putting on (donning) personal protective equipment (PPE)?",
+    "options": { "A": "Gloves → mask → gown → eyewear", "B": "Gown → mask → eyewear → gloves", "C": "Mask → gloves → gown → eyewear", "D": "Eyewear → gown → gloves → mask" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 67,
+    "question": "What is the FIRST action a dental assistant should take immediately after a needlestick injury?",
+    "options": { "A": "Squeeze the wound firmly to force blood out", "B": "Wash the area immediately with soap and water", "C": "Apply bleach directly to the wound", "D": "Wait until the end of the shift to report it" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 68,
+    "question": "According to CDC guidelines, how often must a face mask be changed?",
+    "options": { "A": "Once per day", "B": "Between patients, and during treatment if it becomes wet or soiled", "C": "Only when it tears", "D": "After every third patient" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 69,
+    "question": "What are the recommended dry heat sterilization parameters for endodontic instruments?",
+    "options": { "A": "121°C for 30 minutes", "B": "160°C (320°F) for 1–1.5 hours", "C": "100°C for 10 minutes", "D": "80°C overnight" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 70,
+    "question": "Where should an extracted tooth containing an amalgam restoration be disposed of?",
+    "options": { "A": "In the regular office trash", "B": "In the incinerator", "C": "In a sealed amalgam waste container", "D": "In the general recycling bin" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 71,
+    "question": "How must dental handpieces be processed between patients?",
+    "options": { "A": "Wiped with alcohol gauze only", "B": "Heat-sterilized", "C": "Soaked in tap water", "D": "Covered with a new plastic barrier only" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 72,
+    "question": "What is the single most important way to break the chain of infection in the dental clinic?",
+    "options": { "A": "Wearing double gloves", "B": "Hand hygiene", "C": "Using air freshener", "D": "Leaving the door open" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 73,
+    "question": "Which bloodborne virus poses the highest risk of transmission after a needlestick injury in an unvaccinated healthcare worker?",
+    "options": { "A": "HIV", "B": "Hepatitis B (HBV)", "C": "Hepatitis A (HAV)", "D": "Influenza" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 74,
+    "question": "Which technique must be used when recapping a local anesthetic needle?",
+    "options": { "A": "Two-handed recapping technique", "B": "One-handed scoop technique", "C": "Holding the cap with fingers", "D": "Bending the needle before capping" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 75,
+    "question": "What is the maximum recommended bacterial count for dental unit waterline (DUWL) output water?",
+    "options": { "A": "≤50 CFU/mL", "B": "≤100 CFU/mL", "C": "≤500 CFU/mL", "D": "≤1,000 CFU/mL" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 76,
+    "question": "Which type of gloves should be worn when cleaning contaminated instruments and handling chemicals?",
+    "options": { "A": "Latex examination gloves", "B": "Nitrile examination gloves", "C": "Heavy-duty utility gloves", "D": "Cotton liner gloves" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 77,
+    "question": "What is the ideal type of steam for autoclave sterilization?",
+    "options": { "A": "50% wet steam", "B": "70% saturated steam", "C": "100% dry saturated steam", "D": "Chemical vapor steam" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 78,
+    "question": "What is the primary role of an ultrasonic cleaner in instrument processing?",
+    "options": { "A": "To sterilize critical instruments", "B": "To loosen debris by cavitation and reduce sharps injuries", "C": "To dry instruments after autoclaving", "D": "To lubricate dental handpieces" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 79,
+    "question": "Which sugar substitute does NOT cause dental caries because plaque bacteria cannot ferment it?",
+    "options": { "A": "Sucrose", "B": "Fructose", "C": "Xylitol", "D": "Honey" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 80,
+    "question": "After a professional fluoride gel application, how long should the patient avoid eating, drinking, or rinsing?",
+    "options": { "A": "5 minutes", "B": "15 minutes", "C": "30 minutes", "D": "2 hours" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 81,
+    "question": "What is the daily over-the-counter sodium fluoride mouthrinse concentration?",
+    "options": { "A": "0.5% sodium fluoride", "B": "0.05% sodium fluoride", "C": "2.0% sodium fluoride", "D": "0.001% sodium fluoride" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 82,
+    "question": "What is the main cause of gingivitis?",
+    "options": { "A": "Vitamin deficiency alone", "B": "Plaque accumulation at the gum margin", "C": "Drinking cold water", "D": "Normal tooth eruption" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 83,
+    "question": "At what angle should a soft toothbrush be placed against the gumline in the Bass brushing technique?",
+    "options": { "A": "10 degrees", "B": "45 degrees", "C": "90 degrees", "D": "180 degrees" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 84,
+    "question": "Putting a baby to bed with a bottle of sweetened milk or juice most increases the risk of:",
+    "options": { "A": "Fluorosis", "B": "Early childhood (baby-bottle) caries", "C": "Gingival hyperplasia", "D": "Periodontal pockets" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 85,
+    "question": "Excess systemic fluoride intake while teeth are developing causes:",
+    "options": { "A": "Caries", "B": "Fluorosis (mottled enamel)", "C": "Periodontitis", "D": "Pulpitis" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 86,
+    "question": "What should be done if an oral ulcer has not healed after 2 weeks?",
+    "options": { "A": "Ignore it if it is painless", "B": "Refer/flag it to the dentist promptly for evaluation", "C": "Tell the patient to brush it harder", "D": "Wait 6 months to check again" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 87,
+    "question": "What amount of fluoride toothpaste is recommended for children aged 3 to 6 years?",
+    "options": { "A": "A full ribbon covering the brush", "B": "A pea-sized amount", "C": "A grain-of-rice smear", "D": "No toothpaste until age 10" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 88,
+    "question": "Which microorganism is primarily responsible for initiating dental caries?",
+    "options": { "A": "Candida albicans", "B": "Streptococcus mutans", "C": "Staphylococcus aureus", "D": "Herpes simplex virus" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 89,
+    "question": "What is the most common medical emergency encountered in the dental clinic?",
+    "options": { "A": "Myocardial infarction", "B": "Syncope (fainting)", "C": "Anaphylaxis", "D": "Status epilepticus" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 90,
+    "question": "How should a patient experiencing syncope (fainting) be positioned?",
+    "options": { "A": "Sitting upright with head forward", "B": "Supine with feet elevated (Trendelenburg position)", "C": "Standing with support", "D": "On their stomach" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 91,
+    "question": "What is the first-line medication for a patient experiencing angina chest pain?",
+    "options": { "A": "Insulin", "B": "Nitroglycerin sublingual", "C": "Epinephrine IM", "D": "Antihistamine tablet" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 92,
+    "question": "What is the recommended chest compression rate for adult CPR?",
+    "options": { "A": "60–80 per minute", "B": "80–100 per minute", "C": "100–120 per minute", "D": "140–160 per minute" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 93,
+    "question": "What is the first-line drug administered for a severe anaphylactic reaction?",
+    "options": { "A": "Antihistamine tablet", "B": "Epinephrine (IM, thigh)", "C": "Salbutamol inhaler", "D": "Glucose gel" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 94,
+    "question": "In hypoglycemia (insulin shock), the patient's blood sugar level is:",
+    "options": { "A": "High", "B": "Low", "C": "Normal", "D": "Unchanged" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 95,
+    "question": "After giving fast-acting glucose to a conscious patient with hypoglycemia, when should blood sugar be rechecked?",
+    "options": { "A": "1 minute", "B": "15 minutes", "C": "1 hour", "D": "24 hours" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 96,
+    "question": "During a seizure in the dental chair, what should the dental assistant do?",
+    "options": { "A": "Place a mouth prop between the teeth", "B": "Remove instruments, clear the surrounding area, and protect the patient from injury", "C": "Restrain the patient's arms and legs tightly", "D": "Give the patient water to drink" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 97,
+    "question": "What does the term 'tonic' mean during a seizure?",
+    "options": { "A": "Alternating muscle contraction and relaxation", "B": "Sustained muscle contraction", "C": "Loss of memory only", "D": "Slow, shallow breathing" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 98,
+    "question": "Which statement accurately distinguishes ethics from law in dental practice?",
+    "options": { "A": "Ethics says 'must', and law says 'should'", "B": "Ethics says 'should', and law says 'must'", "C": "Ethics only applies to dentists, not assistants", "D": "Law is optional while ethics is mandatory" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 99,
+    "question": "Failure to use due care in the treatment of a patient is legally defined as:",
+    "options": { "A": "Abandonment", "B": "Malpractice (professional negligence)", "C": "Assault", "D": "Battery" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 100,
+    "question": "Sharing a patient's clinical photos on social media without written consent breaches which ethical principle?",
+    "options": { "A": "Autonomy", "B": "Confidentiality", "C": "Justice", "D": "Beneficence" },
+    "correctAnswer": "B"
+  }
+]

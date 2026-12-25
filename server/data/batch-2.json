@@ -1,0 +1,602 @@
+[
+  {
+    "id": 101,
+    "question": "Which nerve branch provides sensation to the maxillary first premolar and is targeted for its extraction?",
+    "options": { "A": "Anterior superior alveolar nerve", "B": "Middle superior alveolar nerve", "C": "Inferior alveolar nerve", "D": "Lingual nerve" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 102,
+    "question": "What is the primary function of a spoon excavator in restorative dentistry?",
+    "options": { "A": "To measure periodontal pocket depth", "B": "To remove soft dentin, debris, and decay from a cavity", "C": "To pack amalgam into the preparation", "D": "To hold the rubber dam clamp" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 103,
+    "question": "Why should a dental assistant transfer zinc oxide-eugenol (ZOE) carefully?",
+    "options": { "A": "It can dissolve stainless steel instruments", "B": "It may irritate the mucous membrane", "C": "It causes immediate permanent staining of enamel", "D": "It explodes upon contact with water" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 104,
+    "question": "For a cardiac patient prescribed 500 mg antibiotic capsules for prophylaxis before oral surgery, what is the standard regimen?",
+    "options": { "A": "2 tablets before surgery and 2 after", "B": "3 tablets before surgery and 1 after", "C": "4 tablets (2 g) orally 1 hour before surgery", "D": "1 tablet every 6 hours for 3 days before surgery" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 105,
+    "question": "What is the most common reason for continued bleeding after a patient leaves the clinic following a tooth extraction?",
+    "options": { "A": "Taking prescribed painkillers too soon", "B": "Removing the gauze too early", "C": "Eating soft cool food", "D": "Sleeping with the head elevated" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 106,
+    "question": "What is the condition called when a patient stands up suddenly after lying back in the dental chair and feels dizzy due to a rapid drop in blood pressure?",
+    "options": { "A": "Hypertension", "B": "Postural (orthostatic) hypotension", "C": "Hypoglycemia", "D": "Hyperventilation" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 107,
+    "question": "What term describes the process of transforming a restorative material from a soft, moldable form to a hard, set form?",
+    "options": { "A": "Trituration", "B": "Polymerization", "C": "Amalgamation", "D": "Desiccation" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 108,
+    "question": "Which index is used to measure the severity of gingival inflammation?",
+    "options": { "A": "Mobility index", "B": "Bleeding index", "C": "Plaque retention index", "D": "Furcation index" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 109,
+    "question": "When a dentist asks the assistant to prepare a facebow and bite record, which specialty procedure is being performed?",
+    "options": { "A": "Endodontics", "B": "Oral surgery", "C": "Prosthodontics", "D": "Pedodontics" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 110,
+    "question": "If a tooth is etched with phosphoric acid and then accidentally contaminated with saliva before sealant placement, what is the correct action?",
+    "options": { "A": "Wipe it with alcohol and place the sealant", "B": "Re-etch the tooth (e.g., for an additional 30 seconds)", "C": "Polish the tooth with pumice and skip etching", "D": "Apply a thicker layer of bonding agent without re-etching" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 111,
+    "question": "Which anatomical tissue connects the upper and lower lips to the alveolar ridge?",
+    "options": { "A": "Lingual frenum", "B": "Labial frenum", "C": "Incisive papilla", "D": "Uvula" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 112,
+    "question": "What is the spongy bone that forms the base of the nasal cavity and part of the nasal septum?",
+    "options": { "A": "Zygomatic bone", "B": "Ethmoid bone", "C": "Mandible", "D": "Hyoid bone" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 113,
+    "question": "After taking final impressions of both the upper and lower arches for a crown/bridge case, what is typically the next step?",
+    "options": { "A": "Cementing the final crown", "B": "Bite registration", "C": "Removing the rubber dam", "D": "Scaling and polishing" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 114,
+    "question": "Falsifying a dental assistant license is classified as what type of offense?",
+    "options": { "A": "Minor infraction", "B": "Civil tort", "C": "Felony", "D": "Administrative warning" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 115,
+    "question": "Which dental material is commonly used to restore primary teeth because it bonds to tooth structure and releases fluoride?",
+    "options": { "A": "Zinc phosphate", "B": "Glass ionomer", "C": "Impression compound", "D": "Inlay wax" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 116,
+    "question": "In G.V. Black cavity preparation, what is the feature designed to prevent the restoration from being pulled out along the path of insertion?",
+    "options": { "A": "Outline form", "B": "Convenience form", "C": "Retention form", "D": "Resistance form" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 117,
+    "question": "Which instrument is used to remove diseased soft tissue from the inner wall of a periodontal pocket?",
+    "options": { "A": "Spoon excavator", "B": "Gingival curette (gingival curettage)", "C": "Amalgam carrier", "D": "Burnisher" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 118,
+    "question": "Why might a dentist NOT administer local anesthesia before starting a root canal treatment?",
+    "options": { "A": "Local anesthesia is contraindicated in all root canals", "B": "The tooth is non-vital (necrotic)", "C": "The patient has mild gingivitis", "D": "Sodium hypochlorite already numbs the pulp" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 119,
+    "question": "What is the primary purpose of flushing dental unit waterlines (DUWL) at the beginning of each day and between patients?",
+    "options": { "A": "To sterilize the handpiece bearings", "B": "To reduce biofilm", "C": "To solidify biofilm", "D": "To add fluoride to the water supply" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 120,
+    "question": "After a surgical procedure closed with silk sutures, when should the patient typically be instructed to return for suture removal?",
+    "options": { "A": "24 hours", "B": "3 days", "C": "7 days", "D": "30 days" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 121,
+    "question": "What is the primary function of a Weingart plier in orthodontics?",
+    "options": { "A": "To cut thick ligature wires", "B": "To place and manipulate the archwire", "C": "To remove bonded brackets", "D": "To measure overjet" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 122,
+    "question": "What is the function of a surgical needle holder?",
+    "options": { "A": "To cut suture thread", "B": "To retract the cheek", "C": "To hold the suture needle during suturing", "D": "To loosen tooth roots" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 123,
+    "question": "Which type of cleaning agent is required to remove dried blood or exudate from the surface of instruments before sterilization?",
+    "options": { "A": "Plain cold water", "B": "Warm enzymatic cleaner", "C": "Isopropyl alcohol", "D": "Fluoride rinse" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 124,
+    "question": "What is the only method capable of removing particulate matter from steam?",
+    "options": { "A": "Soaking", "B": "Drying", "C": "Filtration", "D": "Spraying" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 125,
+    "question": "Why is ultraviolet (UV) radiation NOT used as a primary dental sterilizer?",
+    "options": { "A": "It destroys all metals", "B": "It has poor penetration ability", "C": "It causes instruments to rust immediately", "D": "It leaves a toxic liquid residue" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 126,
+    "question": "Which water property reduces the efficiency of cleaning materials during instrument processing?",
+    "options": { "A": "Water hardness", "B": "Neutral pH", "C": "Low temperature", "D": "Filtration" },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 127,
+    "question": "Mild alkaline detergents used as cleaning agents typically have a pH range of:",
+    "options": { "A": "0–6.9", "B": "7.0", "C": "8–11.5", "D": "13–14" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 128,
+    "question": "How should the interior surface of a steam sterilizer be cleaned daily before processing?",
+    "options": { "A": "With a wire brush", "B": "With steel wool", "C": "With a mild detergent", "D": "With abrasive scouring powder" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 129,
+    "question": "Which disease is an example of an infection caused by protozoa?",
+    "options": { "A": "Tuberculosis", "B": "Malaria", "C": "Hepatitis B", "D": "Tetanus" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 130,
+    "question": "In a biological indicator culture, a pH indicator changes color when germinating endospores produce:",
+    "options": { "A": "Alkalis", "B": "Acids", "C": "Pure water", "D": "Oxygen" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 131,
+    "question": "What color is commonly used to identify regulated infectious/liquid waste bags in the source guidelines?",
+    "options": { "A": "Blue", "B": "White", "C": "Red", "D": "Green" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 132,
+    "question": "Resident microorganisms normally found on human skin typically have:",
+    "options": { "A": "Very high virulence", "B": "Low virulence", "C": "Extreme heat resistance like spores", "D": "No cell walls" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 133,
+    "question": "Which water-based handwashing agent does NOT have long-acting (residual) germicidal action?",
+    "options": { "A": "Chlorhexidine gluconate", "B": "Iodophors", "C": "Alcohol-based foam with CHG", "D": "Triclosan" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 134,
+    "question": "What is the term for the reproduction and growth of microorganisms or living tissue cells on a nutrient medium?",
+    "options": { "A": "Sterilization", "B": "Culture", "C": "Unit dose", "D": "Disinfection" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 135,
+    "question": "Which sterilization method is best suited for metal instruments that rust or dull in the presence of water vapor?",
+    "options": { "A": "Steam autoclave", "B": "Dry heat sterilization", "C": "Boiling water", "D": "Cold soaking" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 136,
+    "question": "Approximately how long does an intermediate-acting local anesthetic agent typically last?",
+    "options": { "A": "Less than 10 minutes", "B": "About 30 minutes", "C": "About 60 minutes", "D": "More than 6 hours" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 137,
+    "question": "Why must a local anesthetic cartridge NEVER be saved for reuse on another patient?",
+    "options": { "A": "To prevent cartridge leakage", "B": "To prevent cross-infection", "C": "To prevent the glass from cracking", "D": "To avoid changing the expiration date" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 138,
+    "question": "Which characteristic of a patient's pulse describes the pattern or regularity of the heartbeats?",
+    "options": { "A": "Rate", "B": "Volume", "C": "Rhythm", "D": "Pressure" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 139,
+    "question": "Injecting local anesthetic directly into an infected area carries the risk of:",
+    "options": { "A": "Spreading the infection", "B": "Making the anesthetic ineffective", "C": "Both spreading the infection and being ineffective", "D": "Increasing salivary flow" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 140,
+    "question": "What is the most common anatomical site used to take a patient's pulse in the dental office?",
+    "options": { "A": "Carotid artery", "B": "Radial artery", "C": "Brachial artery", "D": "Femoral artery" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 141,
+    "question": "In Korotkoff sounds during blood pressure measurement, which phase occurs when the artery is fully open and the sound disappears (diastolic pressure)?",
+    "options": { "A": "Phase I", "B": "Phase II", "C": "Phase III", "D": "Phase V" },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 142,
+    "question": "Which number in a blood pressure reading reflects the heart muscle at rest (filling)?",
+    "options": { "A": "Systolic pressure", "B": "Diastolic pressure", "C": "Pulse rate", "D": "Korotkoff Phase I" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 143,
+    "question": "What is the sterile surgical team member who passes instruments, sutures, and suction during an operating room procedure called?",
+    "options": { "A": "Circulating assistant", "B": "Anesthesia technician", "C": "Scrub nurse / scrub assistant", "D": "Administrative assistant" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 144,
+    "question": "How is chlorhexidine gluconate mouthwash used as an irrigation/rinse before oral surgery?",
+    "options": { "A": "Full-strength concentrate", "B": "Diluted (0.12–0.2%)", "C": "Mixed with sodium hypochlorite", "D": "Boiled for 10 minutes" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 145,
+    "question": "What does an electrocardiogram (ECG) record?",
+    "options": { "A": "Blood oxygen saturation", "B": "A graph or tracing (series of waves) of the heart's electrical activity", "C": "Core body temperature", "D": "Arterial blood pressure" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 146,
+    "question": "What is the normal pulse rate range for a child?",
+    "options": { "A": "20–50 beats per minute", "B": "50–70 beats per minute", "C": "70–110 beats per minute", "D": "130–160 beats per minute" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 147,
+    "question": "Systolic blood pressure is the highest pressure exerted by the contraction of which heart chamber?",
+    "options": { "A": "Right atrium", "B": "Left atrium", "C": "Right ventricle", "D": "Left ventricle" },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 148,
+    "question": "What is the bluish tinge to the skin caused by a lack of oxygen?",
+    "options": { "A": "Erythema", "B": "Cyanosis", "C": "Pallor", "D": "Jaundice" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 149,
+    "question": "What fruity odor is characteristically noticed on the breath of a patient in diabetic ketoacidosis?",
+    "options": { "A": "Ammonia", "B": "Acetone", "C": "Sulfur", "D": "Garlic" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 150,
+    "question": "Which condition is defined as the sudden interruption of the blood supply to the brain?",
+    "options": { "A": "Syncope", "B": "Acute myocardial infarction", "C": "Stroke (cerebrovascular accident)", "D": "Anaphylaxis" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 151,
+    "question": "What is the function of the administrative dental assistant?",
+    "options": { "A": "Performing dental prophylaxis", "B": "Managing patient records and appointments", "C": "Taking intraoral radiographs", "D": "Diagnosing dental caries" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 152,
+    "question": "Who is credited with discovering inhalation anesthesia?",
+    "options": { "A": "Pierre Fauchard", "B": "Horace Wells", "C": "Paul Revere", "D": "John Baker" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 153,
+    "question": "Which dental specialty focuses on the cause, diagnosis, prevention, and treatment of diseases of the dental pulp?",
+    "options": { "A": "Orthodontics", "B": "Endodontics", "C": "Periodontics", "D": "Prosthodontics" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 154,
+    "question": "Who is credited with dispelling the ancient theory that tooth decay was caused by a 'tooth worm'?",
+    "options": { "A": "Ambroise Paré", "B": "Pierre Fauchard", "C": "Aristotle", "D": "Cornelius Celsus" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 155,
+    "question": "Which dental specialty is concerned with the nature of diseases affecting the oral cavity and adjacent structures?",
+    "options": { "A": "Pediatric dentistry", "B": "Oral pathology", "C": "Orthodontics", "D": "Oral and maxillofacial surgery" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 156,
+    "question": "Which dental specialty focuses on the oral health care and treatment of children?",
+    "options": { "A": "Periodontics", "B": "Endodontics", "C": "Pediatric dentistry", "D": "Prosthodontics" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 157,
+    "question": "Which legal term describes proper and sufficient care, or the absence of negligence?",
+    "options": { "A": "Abandonment", "B": "Due care", "C": "Tort", "D": "Malpractice" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 158,
+    "question": "What is a 'tort' in dental law?",
+    "options": { "A": "A criminal felony", "B": "A civil wrong", "C": "A code of ethics", "D": "A written consent form" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 159,
+    "question": "What are the two general categories of law?",
+    "options": { "A": "Ethical and moral law", "B": "Criminal law and civil law", "C": "Federal and clinic law", "D": "Contractual and verbal law" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 160,
+    "question": "Which task is the primary responsibility of the sterilization assistant?",
+    "options": { "A": "Charting restorations", "B": "Seating and dismissing patients", "C": "Selection and processing of infection control products", "D": "Taking preliminary impressions" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 161,
+    "question": "What is a 'code of ethics' best described as?",
+    "options": { "A": "A government statute", "B": "The profession's guide to professional behavior", "C": "A clinic fee schedule", "D": "A patient's medical history form" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 162,
+    "question": "Which dental team member is licensed to perform dental prophylaxis (scaling and polishing)?",
+    "options": { "A": "Dental assistant", "B": "Dental hygienist", "C": "Laboratory technician", "D": "Administrative assistant" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 163,
+    "question": "In which Angle's molar classification is the mandibular arch positioned distal to normal, often resulting in a retruded chin profile?",
+    "options": { "A": "Class I", "B": "Class II", "C": "Class III", "D": "Class IV" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 164,
+    "question": "What is the term for a condition in which the front teeth do not meet when the patient bites down?",
+    "options": { "A": "Overjet", "B": "Overbite", "C": "Crossbite", "D": "Open bite" },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 165,
+    "question": "Which duct carries saliva from the submandibular gland and opens under the tongue?",
+    "options": { "A": "Stensen's duct", "B": "Wharton's duct", "C": "Parotid duct", "D": "Nasolacrimal duct" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 166,
+    "question": "Which cranial nerve moves the muscles of facial expression and carries taste sensation from the anterior two-thirds of the tongue?",
+    "options": { "A": "Trigeminal nerve (CN V)", "B": "Facial nerve (CN VII)", "C": "Hypoglossal nerve (CN XII)", "D": "Vagus nerve (CN X)" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 167,
+    "question": "What is the only movable bone of the skull?",
+    "options": { "A": "Maxilla", "B": "Zygomatic bone", "C": "Mandible", "D": "Palatine bone" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 168,
+    "question": "Which tissue covers the root of the tooth and provides attachment for periodontal ligament fibers?",
+    "options": { "A": "Enamel", "B": "Dentin", "C": "Cementum", "D": "Gingiva" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 169,
+    "question": "What is the junction where the enamel of the crown meets the cementum of the root?",
+    "options": { "A": "Apical foramen", "B": "Cementoenamel junction (CEJ)", "C": "Contact area", "D": "Line angle" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 170,
+    "question": "Which structure forms the V-shaped space around the contact area between two adjacent teeth?",
+    "options": { "A": "Sulcus", "B": "Embrasure", "C": "Cingulum", "D": "Fossa" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 171,
+    "question": "Which anatomical structures are normal, harmless sebaceous glands found on the buccal mucosa?",
+    "options": { "A": "Aphthous ulcers", "B": "Fordyce granules", "C": "Leukoplakia", "D": "Torus palatinus" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 172,
+    "question": "At approximately what age is the eruption of primary teeth usually complete?",
+    "options": { "A": "1 year", "B": "3 years", "C": "6 years", "D": "12 years" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 173,
+    "question": "During which approximate age range does 'mixed dentition' occur?",
+    "options": { "A": "1–5 years", "B": "6–12 years", "C": "13–17 years", "D": "18–25 years" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 174,
+    "question": "Which permanent teeth are absent in a child's primary (deciduous) dentition?",
+    "options": { "A": "Incisors and canines", "B": "Premolars and third molars", "C": "First and second molars", "D": "Canines and first molars" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 175,
+    "question": "In four-handed dentistry for a right-handed dentist, what is the static zone?",
+    "options": { "A": "7 to 12 o'clock", "B": "12 to 2 o'clock", "C": "2 to 4 o'clock", "D": "4 to 7 o'clock" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 176,
+    "question": "In four-handed dentistry for a right-handed dentist, what is the assistant's zone?",
+    "options": { "A": "7 to 12 o'clock", "B": "12 to 2 o'clock", "C": "2 to 4 o'clock", "D": "4 to 7 o'clock" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 177,
+    "question": "Which fingers should the dental assistant use to retrieve a used instrument from the dentist during instrument transfer?",
+    "options": { "A": "Thumb and index finger", "B": "Little finger ('pinkie pick-up')", "C": "Ring and middle fingers", "D": "Thumb and ring finger" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 178,
+    "question": "Which instrument is used to measure periodontal pocket depth in millimeters?",
+    "options": { "A": "Explorer", "B": "Mouth mirror", "C": "Periodontal probe", "D": "Spoon excavator" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 179,
+    "question": "What is the primary use of articulating paper in restorative dentistry?",
+    "options": { "A": "To dry the tooth surface", "B": "To check the patient's occlusion (bite)", "C": "To hold a matrix band tightly", "D": "To mix dental cement" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 180,
+    "question": "Which G.V. Black cavity classification involves the proximal surface of an anterior tooth WITHOUT the incisal edge?",
+    "options": { "A": "Class I", "B": "Class II", "C": "Class III", "D": "Class IV" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 181,
+    "question": "Which G.V. Black cavity classification describes wear or decay on the cusp tips or incisal edges?",
+    "options": { "A": "Class III", "B": "Class IV", "C": "Class V", "D": "Class VI" },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 182,
+    "question": "In endodontics, which rotary instrument is used to place sealer or paste inside the root canal?",
+    "options": { "A": "Barbed broach", "B": "Lentulo spiral", "C": "Gutta-percha condenser", "D": "Spoon excavator" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 183,
+    "question": "What is the name of the painful condition caused by losing the blood clot after a tooth extraction?",
+    "options": { "A": "Pulpitis", "B": "Alveolar osteitis (dry socket)", "C": "Gingivitis", "D": "Bruxism" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 184,
+    "question": "Which material is commonly used to cement orthodontic bands because it bonds chemically and releases fluoride?",
+    "options": { "A": "Zinc phosphate", "B": "Glass ionomer", "C": "Zinc oxide-eugenol", "D": "Cavity varnish" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 185,
+    "question": "Why is epinephrine (a vasoconstrictor) added to local anesthetic solutions?",
+    "options": { "A": "To shorten the duration of anesthesia", "B": "To increase bleeding at the surgical site", "C": "To prolong anesthesia, reduce bleeding, and slow absorption", "D": "To neutralize acidic dental cements" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 186,
+    "question": "Which type of local anesthetic causes very rare true allergic reactions?",
+    "options": { "A": "Esters (e.g., benzocaine)", "B": "Amides (e.g., lidocaine, articaine)", "C": "Topical sprays only", "D": "Vasoconstrictors" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 187,
+    "question": "What is the correct action a dentist must perform before injecting a local anesthetic to prevent intravascular injection?",
+    "options": { "A": "Heat the cartridge in boiling water", "B": "Aspirate before injecting", "C": "Bend the needle to a 90-degree angle", "D": "Ask the patient to hold their breath" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 188,
+    "question": "Which dental cement has a sedative (soothing) effect on the pulp and is commonly used for temporary restorations?",
+    "options": { "A": "Zinc phosphate", "B": "Zinc oxide-eugenol (ZOE)", "C": "Resin cement", "D": "Composite resin" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 189,
+    "question": "How should zinc phosphate cement be mixed to slow the setting reaction and dissipate heat?",
+    "options": { "A": "In a warm, moist plastic cup", "B": "On a cool glass slab, adding powder in small increments", "C": "In an amalgamator for 30 seconds", "D": "By shaking the powder and liquid in a sealed syringe" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 190,
+    "question": "What is the process of mechanically mixing dental amalgam alloy and mercury in an amalgamator called?",
+    "options": { "A": "Polymerization", "B": "Trituration", "C": "Condensation", "D": "Burnishing" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 191,
+    "question": "How long after placement should a dental amalgam restoration typically be polished?",
+    "options": { "A": "Immediately before the patient leaves", "B": "After 24 hours", "C": "After 1 week", "D": "After 1 month" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 192,
+    "question": "Which of the following is an irreversible hydrocolloid impression material?",
+    "options": { "A": "Agar", "B": "Alginate", "C": "Polysulfide", "D": "Addition silicone (PVS)" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 193,
+    "question": "What happens to an alginate impression if it is left sitting in the open air and loses water?",
+    "options": { "A": "Imbibition (swells)", "B": "Syneresis (shrinks)", "C": "Polymerization (hardens)", "D": "Calcification" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 194,
+    "question": "What does the dental root 'cheil-' refer to?",
+    "options": { "A": "Tongue", "B": "Lip", "C": "Gum", "D": "Bone" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 195,
+    "question": "What does the term 'bruxism' mean?",
+    "options": { "A": "Bad breath", "B": "Grinding or clenching of teeth", "C": "Dry mouth", "D": "Swelling of the gingiva" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 196,
+    "question": "Wear of tooth structure caused by tooth-to-tooth contact (such as grinding) is called:",
+    "options": { "A": "Abrasion", "B": "Attrition", "C": "Erosion", "D": "Abfraction" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 197,
+    "question": "Which term describes tooth wear caused by an external mechanical object, such as aggressive hard toothbrushing?",
+    "options": { "A": "Attrition", "B": "Abrasion", "C": "Erosion", "D": "Caries" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 198,
+    "question": "What is the difference between gingivitis and periodontitis?",
+    "options": { "A": "Gingivitis is irreversible; periodontitis is reversible", "B": "Gingivitis causes bone loss; periodontitis does not", "C": "Gingivitis is reversible without bone loss; periodontitis involves irreversible loss of supporting bone/ligament", "D": "There is no clinical difference between them" },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 199,
+    "question": "Which term refers to a localized collection of pus in the oral tissues?",
+    "options": { "A": "Cellulitis", "B": "Abscess", "C": "Fistula", "D": "Plaque" },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 200,
+    "question": "Which type of radiographic film shows the entire tooth from crown to root apex?",
+    "options": { "A": "Bitewing", "B": "Periapical", "C": "Cephalometric", "D": "Panoramic" },
+    "correctAnswer": "B"
+  }
+]
